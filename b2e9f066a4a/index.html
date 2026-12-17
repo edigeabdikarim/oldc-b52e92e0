@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бюджет денег 2027 — Daracom</title>
+<style>
+:root{--ink:#1d2430;--mute:#6b7480;--line:#e3e6ea;--bg:#f6f7f9;--card:#fff;--neg:#b23b3b;--acc:#2f5fa7;--ov:#fff1c2;--in:#f4f8ff;--low:#ffe3c4}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.45 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+header{padding:20px 28px 6px}
+h1{margin:0 0 4px;font-size:22px}
+.sub{color:var(--mute);font-size:13px}
+section{margin:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 14px}
+h2{margin:0 0 6px;font-size:18px}
+.note{color:var(--mute);font-size:12.5px;margin:4px 0 10px}
+.params{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-end}
+.params label{display:flex;flex-direction:column;font-size:12.5px;color:var(--mute);gap:3px}
+.params input{font:inherit;font-size:14px;padding:5px 8px;border:1px solid #c9ced5;border-radius:6px;width:150px}
+.params input.wide{width:220px}
+.btn{display:inline-block;padding:6px 12px;border:1px solid #c9ced5;border-radius:6px;background:#fff;cursor:pointer;font:inherit;font-size:13px}
+.btn:hover{border-color:var(--acc)}
+.btn.pri{background:var(--acc);color:#fff;border-color:var(--acc)}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.saved{font-size:12px;color:var(--mute)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:6px 0 10px}
+.kpi{border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.kpi .l{color:var(--mute);font-size:12px}
+.kpi .v{font-size:21px;font-weight:700;margin-top:2px}
+.kpi .v .u{font-size:13px;font-weight:500;color:var(--mute)}
+.kpi .s{font-size:12px;color:var(--mute)}
+.kpi.bad .v{color:var(--neg)}
+.wrap{overflow-x:auto;border:2px solid #4a5260;border-radius:6px;-webkit-overflow-scrolling:touch}
+table.t{border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:12.5px;width:max-content;min-width:100%}
+.t th,.t td{padding:4px 6px;border-bottom:1px solid var(--line);border-left:1px solid #edf0f3;text-align:right;white-space:nowrap}
+.t th{position:sticky;top:0;z-index:3;background:#eef1f5;font-size:13px;font-weight:700;text-align:center;border-bottom:2px solid #4a5260}
+.t td.nm,.t th.nm{position:sticky;left:0;z-index:2;text-align:left;min-width:270px;max-width:270px;white-space:normal;background:#fff;border-left:0}
+.t th.nm{z-index:4;background:#eef1f5}
+.t td.how{text-align:left;color:var(--acc);cursor:pointer;font-size:12px;min-width:150px;text-decoration:underline dotted}
+.t td.how.na{color:var(--mute);cursor:default;text-decoration:none}
+.t td.y26{color:var(--mute)}
+.t td.tot{font-weight:700;border-left:2px solid #b9c6d8;background:#f1f5fa;min-width:84px}
+.t td.pc{color:var(--mute);min-width:52px;border-right:2px solid #b9c6d8}
+.t td.m{min-width:66px}
+.t tr.art td.nm{padding-left:22px}
+.t tr.grp td{font-weight:700;background:#f0f2f5;border-top:2px solid #4a5260;cursor:pointer}
+.t tr.grp td.nm{background:#f0f2f5}
+.t tr.grp td.nm::before{content:"▾ ";color:var(--mute)}
+.t tr.grp.closed td.nm::before{content:"▸ "}
+.t tr.sum td{font-weight:800;background:#e3efdf;border-top:2px solid #4a5260;border-bottom:2px solid #4a5260;font-size:13px}
+.t tr.sum td.nm{background:#e3efdf}
+.t tr.bal td{font-weight:600;background:#fafbfc}
+.t tr.bal td.nm{background:#fafbfc}
+.t tr.sub td{font-size:11.5px;color:#4c5562;background:#fbfcfd}
+.t tr.sub td.nm{padding-left:40px;background:#fbfcfd}
+.t td.neg{color:var(--neg)}
+.t td.low{background:var(--low)!important}
+.t .pr{display:block;font-size:10.5px;color:var(--mute);font-weight:400}
+.t td.ed{cursor:text}
+.t td.ed:hover{outline:1px dashed #9fb3cf;outline-offset:-2px}
+.t td.ov{background:var(--ov)}
+.t td.inp{background:var(--in);padding:1px 2px}
+.t input.c{width:68px;font:inherit;text-align:right;border:1px solid transparent;background:transparent;padding:2px 3px}
+.t input.c:focus{border-color:var(--acc);background:#fff;outline:0}
+.t td.need{box-shadow:inset 0 0 0 2px #e0a100}
+.exp{cursor:pointer;color:var(--acc)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mute);margin:6px 0 10px}
+.sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:5px;border:1px solid var(--line)}
+.rv td.m{padding:2px 3px}
+.rv .h26{display:block;font-size:10.5px;color:#98a0aa;text-align:right;padding-right:4px}
+.rv input.g{width:52px;font:inherit;text-align:right;border:1px solid #c9ced5;border-radius:4px;padding:1px 3px}
+#chart{width:100%;height:230px}
+#bt .y26{display:none}            /* колонка 2026 в бюджете убрана (владелец 16.12) */
+#bt.nohow .how{display:none}      /* «Как считается» — по кнопке */
+#bt td.nm,#bt th.nm{min-width:240px;max-width:240px}
+.scbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 10px;font-size:13px}
+.scbar .scb{padding:6px 12px;border:1px solid #c9ced5;border-radius:16px;background:#fff;cursor:pointer;font:inherit;font-size:13px}
+.scbar .scb.on{background:#1d2430;color:#fff;border-color:#1d2430}
+.scbar input{width:52px;font:inherit;text-align:right;padding:3px 5px;border:1px solid #c9ced5;border-radius:5px}
+.scbar label{display:inline-flex;gap:6px;align-items:center;color:var(--ink)}
+.realbox{display:none;margin:0 0 12px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:#fbf9fe}
+.realbox.on{display:block}
+.realbox table{border-collapse:collapse;font-size:12.5px}
+.realbox td,.realbox th{padding:3px 8px;border-bottom:1px solid var(--line);text-align:right}
+.realbox td:first-child,.realbox th:first-child{text-align:left}
+.realbox input{width:60px;font:inherit;text-align:right;padding:2px 5px;border:1px solid #c9ced5;border-radius:5px}
+.scnote{display:inline-block;margin:0 0 8px;padding:3px 10px;border-radius:12px;background:#eef1f5;font-size:12.5px;font-weight:600}
+/* окно настройки статьи */
+#ovl{position:fixed;inset:0;background:rgba(20,25,35,.35);display:none;z-index:20;align-items:flex-start;justify-content:center;overflow:auto;padding:40px 10px}
+#ovl.on{display:flex}
+#pan{background:#fff;border-radius:10px;max-width:760px;width:100%;padding:18px 22px;box-shadow:0 10px 40px rgba(0,0,0,.25)}
+#pan h3{margin:0 0 4px;font-size:17px}
+#pan table{border-collapse:collapse;width:100%;font-size:13px;margin:8px 0}
+#pan th,#pan td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:right}
+#pan th:first-child,#pan td:first-child{text-align:left}
+#pan th{font-size:12px;color:var(--mute)}
+#pan input[type=text]{width:90px;font:inherit;text-align:right;padding:3px 6px;border:1px solid #c9ced5;border-radius:5px}
+#pan select{font:inherit;padding:4px 8px;border:1px solid #c9ced5;border-radius:6px}
+#pan .row{margin:10px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#pan .foot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:14px}
+#pan td.need input{border-color:#e0a100;box-shadow:0 0 0 2px #ffe08a}
+@media print{
+  @page{size:A4 landscape;margin:8mm}
+  body{background:#fff;font-size:10px}
+  .noprint,#ovl{display:none!important}
+  section{margin:4px 0;border:0;padding:0}
+  .wrap{overflow:visible;border:1.5px solid #333}
+  .t{font-size:8.5px}
+  .t th,.t td{padding:1px 3px}
+  .t td.nm,.t th.nm{min-width:170px;max-width:170px;position:static}
+  .t th{position:static}
+  .t td.how{display:none}.t th.how{display:none}
+  .t td.m{min-width:0}
+  .t input.c{width:46px;padding:0;border:0}
+  #chart{height:150px}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Бюджет денег 2027 <span class="sub" id="pname"></span></h1>
+  <div class="sub">Daracom · по месяцам, статьи как в ДДС · все суммы в млн ₸ · подсказки — ДДС январь–ноябрь 2026 (снят <span id="snyato"></span>)</div>
+</header>
+
+<section class="noprint">
+  <div class="params">
+    <label>Название плана<input id="p_name" class="wide" type="text"></label>
+    <label>Остаток денег на 01.01.2027, млн<input id="p_start" type="text" placeholder="введите"></label>
+    <div class="btns">
+      <button class="btn pri" id="b_save">Сохранить план в файл</button>
+      <button class="btn" id="b_load">Загрузить план из файла</button>
+      <button class="btn" id="b_reset">Начать заново (версия 17.12)</button>
+      <button class="btn" id="b_print">Печать</button>
+      <input type="file" id="f_load" accept=".json" style="display:none">
+    </div>
+  </div>
+  <div class="note" id="savednote">Всё, что вы вводите, само сохраняется в этом браузере на этом компьютере. Файлом можно сохранить версию («план v1», «с кредитом») и открыть её потом или на другом компьютере.</div>
+</section>
+
+<section>
+  <div class="scbar noprint">Сценарий:
+    <button class="scb" data-sc="base">План</button><button class="scb" data-sc="real">Реалистичный</button><button class="scb" data-sc="pes">Пессимистичный</button>
+    <span>· пессимистичный <input id="sc_pes" type="text"> % плана выручки</span>
+    <span class="exp" id="realtgl">проценты реалистичного по магазинам ▸</span>
+  </div>
+  <div class="realbox noprint" id="realbox"></div>
+  <div class="kpis" id="kpis"></div>
+  <svg id="chart" viewBox="0 0 1000 230" preserveAspectRatio="none"></svg>
+  <div class="legend"><span>свободный остаток на конец месяца:</span><span><span class="sw" style="background:#2f5fa7"></span>план</span>
+    <span><span class="sw" style="background:#7b4bb7"></span>реалистичный</span><span><span class="sw" style="background:#c0392b"></span><span id="lg_pes">пессимистичный</span></span>
+    <span><span class="sw" style="background:#b23b3b"></span>ноль</span></div>
+</section>
+
+<section id="s26">
+  <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+    <h2 style="margin:0">Как копились деньги в 2026 — факт ДДС</h2>
+    <button class="btn noprint" id="b26">Скрыть блок</button>
+  </div>
+  <div id="s26body">
+  <div class="note">Остаток денег во всех кошельках на конец месяца по своду ДДС (снимок 13.12.2026), вместе с кошельками учредителей; декабрь ещё не закрыт.</div>
+  <div class="scbar noprint" style="margin-top:6px">Показать:
+    <label><input type="checkbox" id="c_p100" style="width:auto"> если бы план 2026 выполнялся на 100 %</label>
+  </div>
+  <div class="note" id="n100"></div>
+  <div class="legend" id="lg26"></div>
+  <svg id="chart26" viewBox="0 0 1000 250" preserveAspectRatio="none" style="width:100%;height:250px"></svg>
+  <div class="wrap" style="margin-top:8px"><table class="t" id="t26"></table></div>
+  </div>
+</section>
+
+<section>
+  <h2>1. План выручки по магазинам</h2>
+  <div class="note">План 2027 = планы магазинов, поставленные на 2026 год, увеличенные на 5 %. Above Есентай, Kaspi, E-com и Garage sale — введены отдельно. Серая цифра под ячейкой — факт 2026 по ДДС за вычетом возвратов (для сравнения). Любую ячейку можно поправить.</div>
+  <div class="wrap"><table class="t rv" id="revt"></table></div>
+</section>
+
+<section>
+  <h2>2. Бюджет денег по статьям</h2>
+  <button class="btn noprint" id="bhow" style="margin:0 0 8px">Показать «Как считается»</button>
+  <div class="note">В колонке «Как считается» можно поменять способ статьи: <b>% от выручки магазина</b> (свой процент у каждого магазина), <b>сумма в месяц</b>, <b>вручную по месяцам</b>.
+    Любую посчитанную ячейку можно заменить своей цифрой: нажмите на неё и введите число (сотрёте — вернётся расчёт). Расходы можно вводить без минуса — знак ставится сам.</div>
+  <div class="legend">
+    <span><span class="sw" style="background:var(--in)"></span>ввод вручную</span>
+    <span><span class="sw" style="background:var(--ov)"></span>своя цифра вместо расчёта</span>
+    <span><span class="sw" style="box-shadow:inset 0 0 0 2px #e0a100"></span>нужно ввести (нет данных 2026)</span>
+    <span>▸ у статьи — раскрыть по магазинам</span>
+  </div>
+  <div class="scnote" id="scnote"></div>
+  <div class="wrap"><table class="t" id="bt"></table></div>
+</section>
+
+<div id="ovl"><div id="pan"></div></div>
+
+<script>
+var DATA = {"stores": [{"key": "Магазин Астана", "label": "Астана", "retail": true, "new": false, "r26": [110.954, 73.753, 85.166, 70.422, 76.617, 81.461, 81.339, 61.044, 69.217, 122.624, 130.25], "plan": [115.5, 84.0, 89.25, 105.0, 105.0, 94.5, 94.5, 94.5, 97.65, 99.75, 136.5, 141.75], "real": 90.6}, {"key": "Магазин Абайка", "label": "Абайка", "retail": true, "new": false, "r26": [40.394, 31.224, 53.863, 40.154, 45.152, 46.844, 42.623, 39.181, 44.704, 69.591, 58.865], "plan": [54.6, 39.375, 52.5, 57.75, 54.6, 47.25, 47.25, 47.25, 57.75, 57.75, 68.25, 68.25], "real": 92.1}, {"key": "Магазин Есентай", "label": "Есентай", "retail": true, "new": false, "r26": [49.338, 51.513, 35.413, 45.971, 41.161, 37.883, 37.49, 33.576, 37.819, 55.617, 58.056], "plan": [55.65, 47.25, 57.75, 52.5, 57.75, 52.5, 47.25, 47.25, 55.65, 52.5, 63.0, 63.0], "real": 86.2}, {"key": "Магазин Мира", "label": "Мира", "retail": true, "new": false, "r26": [27.7, 28.735, 36.199, 33.74, 40.454, 34.445, 38.189, 27.773, 32.914, 52.573, 46.052], "plan": [45.15, 36.75, 47.25, 47.25, 42.0, 42.0, 42.0, 42.0, 44.1, 47.25, 54.6, 54.6], "real": 85.4}, {"key": "Магазин Восход", "label": "Восход (Аутлет)", "retail": true, "new": false, "r26": [28.226, 23.678, 24.726, 20.787, 30.492, 26.253, 31.919, 26.546, 27.766, 37.119, 31.685], "plan": [28.35, 29.4, 29.4, 29.4, 27.3, 29.4, 31.5, 31.5, 31.5, 32.55, 36.75, 36.75], "real": 96.3}, {"key": "Магазин Above", "label": "Above", "retail": true, "new": false, "r26": [16.181, 7.858, 19.357, 10.715, 15.051, 14.958, 14.352, 12.122, 10.682, 12.508, 16.959], "plan": [15.75, 18.9, 21.0, 22.05, 21.0, 21.0, 21.0, 21.0, 23.1, 23.1, 23.1, 23.1], "real": 68.5}, {"key": "Магазин Above Астана", "label": "Above Астана", "retail": true, "new": false, "r26": [8.87, 14.296, 12.577, 9.129, 11.903, 15.999, 19.417, 15.754, 15.122, 39.711, 32.596], "plan": [15.75, 26.25, 26.25, 21.0, 21.0, 21.0, 21.0, 23.1, 31.5, 31.5, 42.0, 42.0], "real": 73.2}, {"key": "Магазин Above Есентай", "label": "Above Есентай (новый)", "retail": true, "new": true, "r26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "plan": null, "real": 68.5}, {"key": "Магазин Kaspi", "label": "Kaspi", "retail": true, "new": false, "r26": [5.626, 5.075, 2.407, 3.711, 4.209, 6.502, 1.686, 4.59, 5.281, 3.228, 9.448], "plan": null, "real": 100.0}, {"key": "Офис", "label": "E-com", "retail": false, "new": false, "r26": [0.0, 0.0, 0.0, 0.0, 0.0, 1.124, 1.958, 0.915, 1.205, 2.163, 4.101], "plan": null, "real": 100.0}, {"key": "Garage sale", "label": "Garage sale", "retail": false, "new": false, "r26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 19.54, 0.0, 0.0, 0.0], "plan": null, "real": 100.0}], "groups": [{"id": "in", "name": "Поступления", "act": "op"}, {"id": "direct", "name": "Прямые расходы", "act": "op"}, {"id": "open", "name": "Открытие Above Есентай", "act": "op"}, {"id": "zp", "name": "Зарплаты", "act": "op"}, {"id": "tax", "name": "Налоги", "act": "op"}, {"id": "rent", "name": "Аренда", "act": "op"}, {"id": "bank", "name": "Услуги банка", "act": "op"}, {"id": "mkt", "name": "Маркетинг", "act": "op"}, {"id": "maint", "name": "Содержание магазинов и офиса", "act": "op"}, {"id": "trans", "name": "Транспорт и командировки", "act": "op"}, {"id": "staff", "name": "Персонал", "act": "op"}, {"id": "other", "name": "Прочие расходы", "act": "op"}, {"id": "pay", "name": "Учредитель", "act": "op"}, {"id": "inv", "name": "Инвестиционная деятельность", "act": "inv"}, {"id": "fin", "name": "Финансовая деятельность", "act": "fin"}, {"id": "dep", "name": "Депозит", "act": "dep"}], "arts": [{"id": "Продажи товаров", "name": "Продажи товаров (за вычетом возвратов)", "grp": "in", "sign": 1, "y26": [287.29, 236.132, 269.708, 234.63, 265.039, 265.47, 268.974, 241.042, 244.71, 395.134, 388.013], "method": "rev"}, {"id": "Прочее поступление", "name": "Прочее поступление", "grp": "in", "sign": 1, "y26": [1.553, 3.485, 2.625, 0.0, 0.0, 8.013, 0.0, 0.0, 0.0, 0.0, 1.436], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "Закупка товара", "name": "Закупка товара", "grp": "direct", "sign": -1, "y26": [-108.869, -124.06, -148.672, -164.822, -97.381, -140.705, -192.546, -118.321, -140.146, -213.408, -225.007], "method": "manual", "monthly": [108.869, 124.06, 148.672, 164.822, 97.381, 140.705, 192.546, 118.321, 140.146, 213.408, 225.007, 225.007]}, {"id": "Логистика (Италия, Германия, Вьетнам)", "name": "Логистика (Италия, Германия, Вьетнам)", "grp": "direct", "sign": -1, "y26": [-3.89, -17.227, -10.683, -13.0, -12.0, -5.5, -6.0, -12.0, -18.0, -20.6, -20.0], "method": "ofzak", "pct": 8.298}, {"id": "_open_remont", "name": "Ремонт", "grp": "open", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "_open_vznos", "name": "Обеспечительный взнос", "grp": "open", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "_open_os", "name": "Оборудование, мебель, техника", "grp": "open", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "_open_zakup", "name": "Первая закупка товара", "grp": "open", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "_open_naim", "name": "Найм и обучение персонала", "grp": "open", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "_open_proch", "name": "Прочее к открытию", "grp": "open", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "Зарплата Продавцы", "name": "Зарплата Продавцы", "grp": "zp", "sign": -1, "y26": [-25.525, -26.817, -19.484, -25.488, -19.599, -21.637, -22.915, -23.035, -18.903, -21.001, -37.46], "method": "stores", "pct": {"Магазин Есентай": 7.744, "Магазин Мира": 8.319, "Магазин Абайка": 10.302, "Магазин Астана": 7.992, "Магазин Восход": 9.23, "Магазин Above": 15.847, "Магазин Above Астана": 4.405, "Магазин Above Есентай": 15.847}, "fix": {}, "common": 0.039, "pct26": {"Магазин Есентай": 7.744, "Магазин Мира": 8.319, "Магазин Абайка": 10.302, "Магазин Астана": 7.992, "Магазин Восход": 9.23, "Магазин Above": 15.847, "Магазин Above Астана": 4.405}, "avg26": {"Магазин Есентай": 3.406, "Магазин Мира": 3.016, "Магазин Абайка": 4.801, "Магазин Астана": 6.995, "Магазин Восход": 2.594, "Магазин Above": 2.172, "Магазин Above Астана": 0.782}}, {"id": "Зарплата Офис", "name": "Зарплата Офис", "grp": "zp", "sign": -1, "y26": [-13.525, -13.569, -14.329, -18.39, -17.505, -13.579, -15.354, -14.739, -15.132, -14.241, -15.422], "method": "manual", "monthly": [15.071, 15.071, 15.071, 15.071, 15.071, 15.071, 15.071, 15.071, 15.071, 15.071, 15.071, 15.071]}, {"id": "Зарплата Офис — дельта повышения", "name": "Зарплата Офис — дельта повышения", "grp": "zp", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "Зарплата СММ маркетинг, мерчандайзер", "name": "Зарплата СММ маркетинг, мерчандайзер", "grp": "zp", "sign": -1, "y26": [-4.303, -5.143, -4.482, -5.091, -5.216, -4.181, -4.82, -6.262, -5.119, -7.367, -6.001], "method": "manual", "monthly": [5.271, 5.271, 5.271, 5.271, 5.271, 5.271, 5.271, 5.271, 5.271, 5.271, 5.271, 5.271]}, {"id": "Зарплата Техперсонал", "name": "Зарплата Техперсонал", "grp": "zp", "sign": -1, "y26": [-0.575, -0.761, -0.805, -0.685, -0.905, -1.105, -0.619, -0.785, -0.565, -0.815, -0.928], "method": "fixed", "amount": 0.777}, {"id": "Зарплата Водитель", "name": "Зарплата Водитель", "grp": "zp", "sign": -1, "y26": [-0.096, -0.363, -0.215, -0.152, -0.152, -0.193, -0.14, -0.236, -0.242, -0.216, -0.212], "method": "fixed", "amount": 0.202}, {"id": "Зарплата Аутсорс", "name": "Зарплата Аутсорс", "grp": "zp", "sign": -1, "y26": [-0.05, -0.05, -0.05, -0.05, -0.05, -0.05, -0.05, -0.05, -0.05, -0.05, -0.05], "method": "fixed", "amount": 0.05}, {"id": "Компенсация при увольнении", "name": "Компенсация при увольнении", "grp": "zp", "sign": -1, "y26": [0.0, -0.207, -0.207, -0.272, -0.583, -0.342, -0.067, 0.0, -0.255, -0.706, -0.021], "method": "fixed", "amount": 0.242}, {"id": "Налоги ИП (квартальные)", "name": "Налоги ИП (квартальные)", "grp": "tax", "sign": -1, "y26": [-1.209, -36.086, 0.0, 0.0, 0.0, 0.0, 0.0, -45.664, 0.0, 0.0, 0.0], "method": "tax", "rate": 2.93, "base": 1925.9}, {"id": "Налоги ЗП", "name": "Налоги ЗП", "grp": "tax", "sign": -1, "y26": [-2.375, -3.355, -3.161, -3.272, -3.388, -3.145, -3.092, -3.034, -3.477, -3.526, -3.822], "method": "stores", "pct": {"Магазин Есентай": 1.131, "Магазин Абайка": 0.845, "Магазин Астана": 0.537, "Магазин Восход": 1.383, "Магазин Мира": 1.478, "Магазин Above": 1.381, "Магазин Above Астана": 0.999, "Магазин Above Есентай": 1.381}, "fix": {}, "common": 0.588, "pct26": {"Магазин Есентай": 1.131, "Магазин Абайка": 0.845, "Магазин Астана": 0.537, "Магазин Восход": 1.383, "Магазин Мира": 1.478, "Магазин Above": 1.381, "Магазин Above Астана": 0.999}, "avg26": {"Магазин Есентай": 0.497, "Магазин Абайка": 0.394, "Магазин Астана": 0.47, "Магазин Восход": 0.389, "Магазин Мира": 0.536, "Магазин Above": 0.189, "Магазин Above Астана": 0.177}}, {"id": "Налоги", "name": "Налоги", "grp": "tax", "sign": -1, "y26": [-0.062, -0.421, 0.0, 0.0, -0.188, 0.0, 0.0, -0.188, 0.0, 0.0, 0.0], "method": "fixed", "amount": 0.078}, {"id": "Штраф", "name": "Штраф", "grp": "tax", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.043, -0.043, 0.0, -0.06, 0.0], "method": "fixed", "amount": 0.013}, {"id": "Аренда торговых точек", "name": "Аренда торговых точек", "grp": "rent", "sign": -1, "y26": [-29.27, -8.099, -37.112, -21.913, -21.533, -37.154, -7.811, -37.482, -12.486, -45.082, -26.488], "method": "stores", "pct": {}, "fix": {"Магазин Абайка": 3.594, "Магазин Восход": 2.07, "Магазин Мира": 2.645, "Магазин Above Астана": 6.506, "Магазин Есентай": 3.63, "Магазин Астана": 7.413}, "common": 0.0, "pct26": {"Магазин Абайка": 7.712, "Магазин Восход": 7.366, "Магазин Мира": 7.295, "Магазин Above Астана": 36.631, "Магазин Есентай": 8.252, "Магазин Астана": 8.469}, "avg26": {"Магазин Абайка": 3.594, "Магазин Восход": 2.07, "Магазин Мира": 2.645, "Магазин Above Астана": 6.506, "Магазин Есентай": 3.63, "Магазин Астана": 7.413}, "need": ["Магазин Above Есентай"]}, {"id": "Аренда переменная", "name": "Аренда переменная", "grp": "rent", "sign": -1, "y26": [-8.961, -14.389, -3.012, -7.255, -5.974, -3.344, -3.882, -8.51, -2.297, -5.666, 0.0], "method": "stores", "pct": {"Магазин Астана": 4.124, "Магазин Есентай": 4.874}, "fix": {}, "common": 0.0, "pct26": {"Магазин Астана": 4.124, "Магазин Есентай": 4.874}, "avg26": {"Магазин Астана": 3.61, "Магазин Есентай": 2.144}}, {"id": "Аренда офиса", "name": "Аренда офиса", "grp": "rent", "sign": -1, "y26": [-1.5, -1.5, -1.5, -1.5, -1.5, -1.436, -1.42, -1.423, -1.5, -1.5, -1.5], "method": "fixed", "amount": 1.48}, {"id": "Аренда и Охрана Склада", "name": "Аренда и Охрана Склада", "grp": "rent", "sign": -1, "y26": [-0.33, -0.246, -0.336, -0.669, -0.157, -0.386, -0.486, -0.715, -0.05, -0.808, -0.436], "method": "fixed", "amount": 0.42}, {"id": "Обеспечительный взнос", "name": "Обеспечительный взнос", "grp": "rent", "sign": -1, "y26": [-9.647, -0.136, -6.798, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "Услуги банка", "name": "Услуги банка", "grp": "bank", "sign": -1, "y26": [-2.312, -1.822, -2.014, -2.016, -2.409, -2.962, -1.694, -2.186, -2.323, -4.072, -4.727], "method": "stores", "pct": {"Магазин Есентай": 0.814, "Магазин Астана": 1.045, "Магазин Мира": 1.08, "Магазин Восход": 0.863, "Магазин Above": 0.805, "Магазин Абайка": 0.625, "Магазин Above Астана": 1.602, "Магазин Above Есентай": 0.805}, "fix": {}, "common": 0.001, "pct26": {"Магазин Есентай": 0.814, "Магазин Астана": 1.045, "Магазин Мира": 1.08, "Магазин Восход": 0.863, "Магазин Above": 0.805, "Магазин Абайка": 0.625, "Магазин Above Астана": 1.602}, "avg26": {"Магазин Есентай": 0.358, "Магазин Астана": 0.915, "Магазин Мира": 0.392, "Магазин Восход": 0.243, "Магазин Above": 0.11, "Магазин Абайка": 0.291, "Магазин Above Астана": 0.285}}, {"id": "Услуги банка Kaspi", "name": "Услуги банка Kaspi", "grp": "bank", "sign": -1, "y26": [-0.713, -0.606, -0.301, -0.551, -0.523, -0.754, -0.235, -0.538, -0.64, -0.384, -1.108], "method": "stores", "pct": {"Магазин Kaspi": 12.273}, "fix": {}, "common": 0.0, "pct26": {"Магазин Kaspi": 12.273}, "avg26": {"Магазин Kaspi": 0.578}}, {"id": "Блогеры", "name": "Блогеры", "grp": "mkt", "sign": -1, "y26": [-5.15, 0.0, -10.0, 0.0, -0.4, -1.6, -1.4, -0.325, -5.3, -5.3, -0.3], "method": "fixed", "amount": 2.707}, {"id": "Реклама, таргет", "name": "Реклама, таргет", "grp": "mkt", "sign": -1, "y26": [-0.35, -0.42, -0.435, -0.541, -0.725, -0.931, -0.87, -0.689, -1.718, -1.696, -1.692], "method": "fixed", "amount": 0.915}, {"id": "Наружная реклама", "name": "Наружная реклама", "grp": "mkt", "sign": -1, "y26": [-0.173, -0.534, -0.947, -0.918, -0.757, -1.248, -0.721, -1.905, -1.104, -1.622, -1.053], "method": "fixed", "amount": 0.998}, {"id": "Съемка, модели", "name": "Съемка, модели", "grp": "mkt", "sign": -1, "y26": [-0.935, -0.667, -1.365, -1.575, -1.34, -1.066, -1.35, -1.519, -0.879, -1.272, -0.879], "method": "fixed", "amount": 1.168}, {"id": "Оплата СМС рассылок", "name": "Оплата СМС рассылок", "grp": "mkt", "sign": -1, "y26": [-0.925, -0.38, -1.065, -0.45, -1.225, -0.475, -0.21, -0.52, -0.65, -0.69, -0.64], "method": "fixed", "amount": 0.657}, {"id": "Оформление витрин", "name": "Оформление витрин", "grp": "mkt", "sign": -1, "y26": [-0.225, -0.399, -1.455, -0.108, -1.17, -0.665, 0.0, -0.525, -0.156, 0.0, -0.34], "method": "fixed", "amount": 0.458}, {"id": "Расход на маркетинг", "name": "Расход на маркетинг", "grp": "mkt", "sign": -1, "y26": [-0.023, -0.51, -0.042, -0.326, -0.044, -0.072, -0.231, -0.198, -0.14, 0.0, 0.0], "method": "fixed", "amount": 0.144}, {"id": "Процент стилиста", "name": "Процент стилиста", "grp": "mkt", "sign": -1, "y26": [0.0, 0.0, -0.232, 0.0, 0.0, -0.071, -0.062, 0.0, 0.0, -0.191, 0.0], "method": "fixed", "amount": 0.051}, {"id": "Услуги по сопровождению шопинга", "name": "Услуги по сопровождению шопинга", "grp": "mkt", "sign": -1, "y26": [-0.016, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.073, -0.029, 0.0], "method": "fixed", "amount": 0.011}, {"id": "Ком услуги", "name": "Ком услуги", "grp": "maint", "sign": -1, "y26": [-0.811, -1.198, -1.734, -1.333, -1.13, -0.991, -1.24, -1.297, -0.644, -0.792, -1.297], "method": "fixed", "amount": 1.133}, {"id": "Телекоммуникации", "name": "Телекоммуникации", "grp": "maint", "sign": -1, "y26": [-0.483, -0.35, -0.25, -0.437, -0.178, -0.557, -0.426, -0.404, -0.187, -0.595, -0.39], "method": "fixed", "amount": 0.387}, {"id": "Программное обслуживание", "name": "Программное обслуживание", "grp": "maint", "sign": -1, "y26": [-0.494, -0.479, -0.451, -0.446, -0.518, -0.638, -0.605, -0.644, -0.583, -0.684, -0.79], "method": "fixed", "amount": 0.576}, {"id": "Охрана", "name": "Охрана", "grp": "maint", "sign": -1, "y26": [-0.068, 0.0, 0.0, 0.0, 0.0, -0.176, -0.067, -0.2, 0.0, -0.2, -0.067], "method": "fixed", "amount": 0.071}, {"id": "Ремонтные работы", "name": "Ремонтные работы", "grp": "maint", "sign": -1, "y26": [-0.561, -0.169, -0.185, -0.461, -0.172, -0.729, -0.555, -0.175, -0.62, -0.076, -1.214], "method": "fixed", "amount": 0.447}, {"id": "Ремонт Фридом", "name": "Ремонт Фридом", "grp": "maint", "sign": -1, "y26": [-6.8, -3.96, -3.5, -2.0, -8.494, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "Ремонт ОС", "name": "Ремонт ОС", "grp": "maint", "sign": -1, "y26": [-0.037, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "fixed", "amount": 0.003}, {"id": "Канцтовары и расходные материалы", "name": "Канцтовары и расходные материалы", "grp": "maint", "sign": -1, "y26": [-0.552, -0.575, -1.434, -0.117, -0.179, -0.298, -0.421, -0.404, -0.291, -0.491, -0.542], "method": "fixed", "amount": 0.482}, {"id": "Содержание торговых точек хоз тов, продукты", "name": "Содержание торговых точек хоз тов, продукты", "grp": "maint", "sign": -1, "y26": [-0.167, -0.099, -0.122, -0.088, -0.166, -0.132, -0.119, -0.073, -0.16, -0.161, -0.146], "method": "fixed", "amount": 0.13}, {"id": "Содержание офиса хоз товары, продукты", "name": "Содержание офиса хоз товары, продукты", "grp": "maint", "sign": -1, "y26": [-0.043, -0.02, -0.02, -0.02, 0.0, 0.0, -0.042, -0.02, -0.02, 0.0, -0.02], "method": "fixed", "amount": 0.019}, {"id": "Затраты на покупателя (чай, кофе, вода)", "name": "Затраты на покупателя (чай, кофе, вода)", "grp": "maint", "sign": -1, "y26": [-0.248, -0.353, -0.001, -0.212, -0.047, -0.156, -0.2, -0.123, -0.12, -0.12, -0.134], "method": "fixed", "amount": 0.156}, {"id": "Реставрация одежды", "name": "Реставрация одежды", "grp": "maint", "sign": -1, "y26": [-0.062, -0.114, -0.122, -0.068, -0.067, -0.098, -0.134, -0.191, -0.069, -0.066, -0.103], "method": "fixed", "amount": 0.1}, {"id": "Транспортные услуги", "name": "Транспортные услуги", "grp": "trans", "sign": -1, "y26": [-0.493, -0.483, -0.557, -0.311, -0.226, -0.321, -0.394, -0.615, -0.472, -0.352, -0.302], "method": "fixed", "amount": 0.411}, {"id": "Транспортные услуги Kaspi", "name": "Транспортные услуги Kaspi", "grp": "trans", "sign": -1, "y26": [-0.016, -0.013, -0.017, -0.016, -0.033, -0.021, -0.031, -0.012, -0.026, -0.03, -0.066], "method": "fixed", "amount": 0.025}, {"id": "Транспортные услуги онлайн продажи", "name": "Транспортные услуги онлайн продажи", "grp": "trans", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.008, 0.0], "method": "fixed", "amount": 0.001}, {"id": "Газель,грузчики", "name": "Газель,грузчики", "grp": "trans", "sign": -1, "y26": [-0.304, -0.33, -0.285, -0.03, 0.0, -0.039, -0.15, -0.485, -0.357, -0.281, -0.075], "method": "fixed", "amount": 0.212}, {"id": "Доставка в Астану", "name": "Доставка в Астану", "grp": "trans", "sign": -1, "y26": [-0.389, -0.134, -0.1, -0.067, -0.093, -0.093, -0.153, -0.214, -0.161, -0.228, -0.154], "method": "fixed", "amount": 0.162}, {"id": "Доставка в Алмату", "name": "Доставка в Алмату", "grp": "trans", "sign": -1, "y26": [-0.011, -0.065, -0.027, -0.133, -0.012, -0.007, -0.102, -0.04, -0.134, -0.135, -0.101], "method": "fixed", "amount": 0.07}, {"id": "Содержание машины", "name": "Содержание машины", "grp": "trans", "sign": -1, "y26": [-0.064, -0.066, -0.123, -0.292, -0.053, -0.06, -0.069, -0.115, -0.067, -0.769, 0.448], "method": "fixed", "amount": 0.112}, {"id": "Командировочные расходы", "name": "Командировочные расходы", "grp": "trans", "sign": -1, "y26": [-2.087, -0.815, -0.557, -0.712, -0.61, -3.028, -0.11, -1.067, -0.178, -0.455, -2.19], "method": "fixed", "amount": 1.074}, {"id": "Расходы на персонал", "name": "Расходы на персонал", "grp": "staff", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -2.1], "method": "fixed", "amount": 0.191}, {"id": "Обучение персонала", "name": "Обучение персонала", "grp": "staff", "sign": -1, "y26": [-0.25, 0.0, -0.2, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "fixed", "amount": 0.041}, {"id": "Поиск и найм персонала", "name": "Поиск и найм персонала", "grp": "staff", "sign": -1, "y26": [-0.092, -0.024, -0.009, -0.039, -0.083, -0.025, -0.072, -0.048, -0.111, -0.068, -0.073], "method": "fixed", "amount": 0.058}, {"id": "Призовой фонд по внутренним конкурсам", "name": "Призовой фонд по внутренним конкурсам", "grp": "staff", "sign": -1, "y26": [-0.025, -0.075, -0.028, -0.048, -0.31, -0.07, -0.019, -0.33, -0.28, -0.38, -0.27], "method": "fixed", "amount": 0.167}, {"id": "Корпоративные мероприятия", "name": "Корпоративные мероприятия", "grp": "staff", "sign": -1, "y26": [0.0, 0.0, 0.0, -0.141, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.1], "method": "fixed", "amount": 0.022}, {"id": "Тайный покупатель", "name": "Тайный покупатель", "grp": "staff", "sign": -1, "y26": [-0.253, -0.038, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "fixed", "amount": 0.026}, {"id": "Подарки от учредителя сотрудникам магазина", "name": "Подарки от учредителя сотрудникам магазина", "grp": "staff", "sign": -1, "y26": [-0.11, 0.0, -0.97, 0.0, -0.025, -0.075, -0.05, -0.035, -0.225, -0.1, -0.075], "method": "fixed", "amount": 0.151}, {"id": "Подарки от учредителя сотрудникам офиса", "name": "Подарки от учредителя сотрудникам офиса", "grp": "staff", "sign": -1, "y26": [-0.1, 0.0, -0.315, -0.05, -0.125, 0.0, -0.025, 0.0, -0.025, -0.025, 0.0], "method": "fixed", "amount": 0.06}, {"id": "Подарки Итальяцам", "name": "Подарки Итальяцам", "grp": "other", "sign": -1, "y26": [-0.15, -0.16, -0.051, -0.363, 0.0, 0.0, -0.073, 0.0, -0.1, -0.028, -0.051], "method": "fixed", "amount": 0.089}, {"id": "Подарки представителям", "name": "Подарки представителям", "grp": "other", "sign": -1, "y26": [0.0, 0.0, -0.261, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "fixed", "amount": 0.024}, {"id": "Мероприятия, благотворительность", "name": "Мероприятия, благотворительность", "grp": "other", "sign": -1, "y26": [-0.184, -0.389, 0.0, 0.0, 0.0, -0.03, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "fixed", "amount": 0.055}, {"id": "Расходы Kaspi", "name": "Расходы Kaspi", "grp": "other", "sign": -1, "y26": [-0.059, -0.02, -0.031, -0.029, -0.03, -0.038, -0.035, -0.03, -0.03, -0.034, -0.03], "method": "fixed", "amount": 0.033}, {"id": "Расходы Garage sale", "name": "Расходы Garage sale", "grp": "other", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.193, -0.165, 0.0, 0.0, 0.0], "method": "fixed", "amount": 0.033}, {"id": "Подочет", "name": "Подочет", "grp": "other", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -0.3, 0.1, 0.0], "method": "fixed", "amount": 0.018}, {"id": "Зарплата учредителя", "name": "Зарплата учредителя", "grp": "pay", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]}, {"id": "Личные расходы учредителя", "name": "Личные расходы учредителя", "grp": "pay", "sign": -1, "y26": [-0.522, -0.323, -3.876, -5.182, -6.977, -5.855, -3.319, -0.134, -2.303, -5.144, -0.66], "method": "fixed", "amount": 3.118}, {"id": "Дастархан по инициативе учредителя", "name": "Дастархан по инициативе учредителя", "grp": "pay", "sign": -1, "y26": [-0.108, -0.088, -0.166, -0.237, -0.093, -0.016, 0.0, -0.056, -0.209, -0.05, -0.073], "method": "fixed", "amount": 0.1}, {"id": "Покупка ОС", "name": "Покупка ОС", "grp": "inv", "sign": -1, "y26": [-23.967, -1.187, -0.155, -0.733, -0.768, -0.089, -0.466, -0.067, -0.509, 0.0, -2.455], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "Разработка сайта", "name": "Разработка сайта", "grp": "inv", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "Продажа ОС", "name": "Продажа ОС", "grp": "inv", "sign": 1, "y26": [0.0, 0.1, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "Оплаты по ранее выданным кредитам и займам", "name": "Оплаты по ранее выданным кредитам и займам", "grp": "inv", "sign": -1, "y26": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, -3.064], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "Получение кредитов и займов", "name": "Получение кредитов и займов", "grp": "fin", "sign": 1, "y26": [0.0, 23.85, 15.0, 25.0, 0.0, 0.0, 0.0, 24.608, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "Оплаты по ранее полученным кредитам и займам", "name": "Оплаты по ранее полученным кредитам и займам", "grp": "fin", "sign": -1, "y26": [0.0, 0.0, -0.961, -1.466, -1.466, -2.35, -2.35, -2.35, -2.557, -4.678, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, {"id": "Проценты по полученным кредитам и займам", "name": "Проценты по полученным кредитам и займам", "grp": "fin", "sign": -1, "y26": [-0.616, -0.943, -1.279, -0.572, -0.89, -1.271, -0.569, -0.89, -0.857, -0.861, -1.178], "method": "fixed", "amount": 0.902}, {"id": "Депозит", "name": "Отложено на депозит", "grp": "dep", "sign": -1, "y26": [6.9, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}], "snyato": "13.12.2026 14:15", "net26": 55.72, "preset": {"v": 1, "name": "План 2027", "start": 10, "thr": 10, "rev": {"Магазин Астана": [115.5, 84, 89.25, 105, 105, 94.5, 94.5, 94.5, 97.65, 99.75, 136.5, 141.75], "Магазин Абайка": [54.6, 39.375, 52.5, 57.75, 54.6, 47.25, 47.25, 47.25, 57.75, 57.75, 68.25, 68.25], "Магазин Есентай": [55.65, 47.25, 57.75, 52.5, 57.75, 52.5, 47.25, 47.25, 55.65, 52.5, 63, 63], "Магазин Мира": [45.15, 36.75, 47.25, 47.25, 42, 42, 42, 42, 44.1, 47.25, 54.6, 54.6], "Магазин Восход": [28.35, 29.4, 29.4, 29.4, 27.3, 29.4, 31.5, 31.5, 31.5, 32.55, 36.75, 36.75], "Магазин Above": [15.75, 18.9, 21, 22.05, 21, 21, 21, 21, 23.1, 23.1, 23.1, 23.1], "Магазин Above Астана": [15.75, 26.25, 26.25, 21, 21, 21, 21, 23.1, 31.5, 31.5, 42, 42], "Магазин Above Есентай": [0, 15, 20, 20, 20, 20, 20, 22, 30, 30, 40, 40], "Магазин Kaspi": [7.704, 5.638, 4.257, 4.297, 4.999, 7.203, 4.898, 6.041, 7.048, 5.016, 14.495, 14.495], "Офис": [4, 4, 4, 4, 4, 6, 7, 9, 11, 13, 15, 15], "Garage sale": [0, 0, 0, 0, 0, 0, 0, 20, 0, 0, 0, 0]}, "a": {"Продажи товаров": {"method": "rev"}, "Прочее поступление": {"method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "Закупка товара": {"method": "manual", "monthly": [108.869, 124.06, 148.672, 164.822, 97.381, 140.705, 192.546, 118.321, 140.146, 213.408, 225.007, 225.007]}, "Логистика (Италия, Германия, Вьетнам)": {"method": "ofzak", "pct": 8.298}, "_open_remont": {"method": "manual", "monthly": [-25, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "_open_vznos": {"method": "manual", "monthly": [-5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "_open_os": {"method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "_open_zakup": {"method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "_open_naim": {"method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "_open_proch": {"method": "manual", "monthly": [-3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "Зарплата Продавцы": {"method": "stores", "pct": {"Магазин Есентай": 7.744, "Магазин Мира": 8.319, "Магазин Абайка": 10.302, "Магазин Астана": 7.992, "Магазин Восход": 9.23, "Магазин Above": 15.847, "Магазин Above Астана": 4.405, "Магазин Above Есентай": 10}, "fix": {}, "common": 0.039}, "Зарплата Офис": {"method": "manual", "monthly": [-15, -15, -15, -15, -15, -15, -15, -15, -15, -15, -15, -15]}, "Зарплата Офис — дельта повышения": {"method": "manual", "monthly": [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]}, "Зарплата СММ маркетинг, мерчандайзер": {"method": "manual", "monthly": [6.5, 6.5, 6.5, 6.5, 6.5, 6.5, 6.5, 6.5, 6.5, 6.5, 6.5, 6.5]}, "Зарплата Техперсонал": {"method": "fixed", "amount": 0.777}, "Зарплата Водитель": {"method": "fixed", "amount": 0.202}, "Зарплата Аутсорс": {"method": "fixed", "amount": 0.05}, "Компенсация при увольнении": {"method": "fixed", "amount": 0.242}, "Налоги ИП (квартальные)": {"method": "tax", "rate": 2.814, "base": 2016.8}, "Налоги ЗП": {"method": "stores", "pct": {"Магазин Есентай": 1.131, "Магазин Абайка": 0.845, "Магазин Астана": 0.537, "Магазин Восход": 1.383, "Магазин Мира": 1.478, "Магазин Above": 1.381, "Магазин Above Астана": 0.999, "Магазин Above Есентай": 1.381}, "fix": {}, "common": 0.588}, "Налоги": {"method": "fixed", "amount": 0.078}, "Штраф": {"method": "fixed", "amount": 0.013}, "Аренда торговых точек": {"method": "stores", "pct": {}, "fix": {"Магазин Абайка": 3.594, "Магазин Восход": 2.07, "Магазин Мира": 2.645, "Магазин Above Астана": 6.506, "Магазин Есентай": 3.63, "Магазин Астана": 7.413, "Магазин Above Есентай": 3}, "common": 0}, "Аренда переменная": {"method": "stores", "pct": {"Магазин Астана": 4.124, "Магазин Есентай": 4.874, "Магазин Above Есентай": 4}, "fix": {}, "common": 0}, "Аренда офиса": {"method": "fixed", "amount": 1.48}, "Аренда и Охрана Склада": {"method": "fixed", "amount": 0.42}, "Обеспечительный взнос": {"method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "Услуги банка": {"method": "stores", "pct": {"Магазин Есентай": 0.814, "Магазин Астана": 1.045, "Магазин Мира": 1.08, "Магазин Восход": 0.863, "Магазин Above": 0.805, "Магазин Абайка": 0.625, "Магазин Above Астана": 1.602, "Магазин Above Есентай": 0.805}, "fix": {}, "common": 0.001}, "Услуги банка Kaspi": {"method": "stores", "pct": {"Магазин Kaspi": 12.273}, "fix": {}, "common": 0}, "Блогеры": {"method": "manual", "monthly": [0, 10, 10, 0, 5, 0, 5, 0, 0, 0, 0, 0]}, "Реклама, таргет": {"method": "fixed", "amount": 1.7}, "Наружная реклама": {"method": "fixed", "amount": 0.998}, "Съемка, модели": {"method": "fixed", "amount": 1.5}, "Оплата СМС рассылок": {"method": "fixed", "amount": 0.5}, "Оформление витрин": {"method": "fixed", "amount": 0.458}, "Расход на маркетинг": {"method": "fixed", "amount": 0.144}, "Процент стилиста": {"method": "fixed", "amount": 0.051}, "Услуги по сопровождению шопинга": {"method": "fixed", "amount": 0.011}, "Ком услуги": {"method": "fixed", "amount": 1.133}, "Телекоммуникации": {"method": "fixed", "amount": 0.387}, "Программное обслуживание": {"method": "fixed", "amount": 0.576}, "Охрана": {"method": "fixed", "amount": 0.071}, "Ремонтные работы": {"method": "fixed", "amount": 0.447}, "Ремонт Фридом": {"method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "Ремонт ОС": {"method": "fixed", "amount": 0.003}, "Канцтовары и расходные материалы": {"method": "fixed", "amount": 0.482}, "Содержание торговых точек хоз тов, продукты": {"method": "fixed", "amount": 0.13}, "Содержание офиса хоз товары, продукты": {"method": "fixed", "amount": 0.019}, "Затраты на покупателя (чай, кофе, вода)": {"method": "fixed", "amount": 0.156}, "Реставрация одежды": {"method": "fixed", "amount": 0.1}, "Транспортные услуги": {"method": "fixed", "amount": 0.411}, "Транспортные услуги Kaspi": {"method": "fixed", "amount": 0.025}, "Транспортные услуги онлайн продажи": {"method": "fixed", "amount": 0.001}, "Газель,грузчики": {"method": "fixed", "amount": 0.212}, "Доставка в Астану": {"method": "fixed", "amount": 0.162}, "Доставка в Алмату": {"method": "fixed", "amount": 0.07}, "Содержание машины": {"method": "fixed", "amount": 0.112}, "Командировочные расходы": {"method": "fixed", "amount": 1.074}, "Расходы на персонал": {"method": "fixed", "amount": 0.191}, "Обучение персонала": {"method": "manual", "monthly": [0.041, 0.041, 0.041, 0.041, 0.041, 0.041, 0.041, 0.041, 0.041, 0.041, 0.041, 0.041]}, "Поиск и найм персонала": {"method": "fixed", "amount": 0.058}, "Призовой фонд по внутренним конкурсам": {"method": "fixed", "amount": 0.167}, "Корпоративные мероприятия": {"method": "fixed", "amount": 0.022}, "Тайный покупатель": {"method": "manual", "monthly": [0.026, 0.026, 0.026, 0.026, 0.026, 0.026, 0.026, 0.026, 0.026, 0.026, 0.026, 0.026]}, "Подарки от учредителя сотрудникам магазина": {"method": "fixed", "amount": 0.151}, "Подарки от учредителя сотрудникам офиса": {"method": "fixed", "amount": 0.06}, "Подарки Итальяцам": {"method": "fixed", "amount": 0.089}, "Подарки представителям": {"method": "fixed", "amount": 0.024}, "Мероприятия, благотворительность": {"method": "fixed", "amount": 0.055}, "Расходы Kaspi": {"method": "manual", "monthly": [0.033, 0.033, 0.033, 0.05, 0.033, 0.033, 0.033, 0.033, 0.033, 0.05, 0.033, 0.033]}, "Расходы Garage sale": {"method": "manual", "monthly": [0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033]}, "Подочет": {"method": "fixed", "amount": 0.018}, "Зарплата учредителя": {"method": "manual", "monthly": [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]}, "Личные расходы учредителя": {"method": "fixed", "amount": 3}, "Дастархан по инициативе учредителя": {"method": "fixed", "amount": 0.1}, "Покупка ОС": {"method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "Разработка сайта": {"method": "manual", "monthly": [10, 0, 5, 0, 5, 0, 0, 0, 0, 0, 0, 0]}, "Продажа ОС": {"method": "fixed", "amount": 0.009}, "Оплаты по ранее выданным кредитам и займам": {"method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "Получение кредитов и займов": {"method": "manual", "monthly": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}, "Оплаты по ранее полученным кредитам и займам": {"method": "fixed", "amount": 3.063}, "Проценты по полученным кредитам и займам": {"method": "fixed", "amount": 0.902}, "Депозит": {"method": "fixed", "amount": 10}}, "ov": {}, "sc": {"pes": 80, "opt": 100, "sel": "real", "zak": false, "real": {"Магазин Астана": 90.6, "Магазин Абайка": 92.1, "Магазин Есентай": 86.2, "Магазин Мира": 85.4, "Магазин Восход": 96.3, "Магазин Above": 80, "Магазин Above Астана": 80, "Магазин Above Есентай": 80, "Магазин Kaspi": 100, "Офис": 100, "Garage sale": 100}}, "ui": {"show26": true, "p100": true, "p100z": true, "how": false}, "plan1": true, "plan105": true}, "bal26": [29.49, 64.1, 57.43, 58.28, 33.24, 62.81, 65.53, 56.74, 31.06, 32.97, 60.89, 84.98], "plan26": {"end": [81.73, 99.44, 126.42, 168.33, 233.57, 259.43, 264.55, 289.9, 356.59, 319.8, 355.56], "extra": [20.23, 28.53, 30.68, 79.18, 42.63, 27.87, 17.05, 68.52, 76.96, -75.42, 13.7], "delta": [17.63, 24.39, 26.13, 66.94, 35.68, 23.14, 13.91, 51.03, 64.78, -64.7, 11.67], "end2": [70.37, 72.08, 81.84, 79.3, 120.63, 130.84, 126.39, 113.28, 136.77, 142.31, 170.39], "delta2": [6.27, 8.37, 8.91, 22.5, 11.75, 7.5, 4.34, 12.57, 21.59, -22.38, 3.98], "zak_sh": 51.8, "logi_sh": 8.3, "share": {"Магазин Астана": 16.18, "Магазин Мира": 14.78, "Магазин Есентай": 18.38, "Магазин Абайка": 14.6, "Магазин Восход": 14.89, "Магазин Above": 21.07, "Магазин Above Астана": 10.48}, "tax_aug_extra": -6.45}};
+var MN = ['Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'];
+var KEY = 'plan-dds-2027-v2';  // v2 — новая структура статей 16.12 (ключи статей = названия)
+var S, R, OPEN = {}, CLOSED = {};
+
+function $(id){return document.getElementById(id);}
+function num(s){ if(s===null||s===undefined) return null; s=String(s).replace(/[\s ]/g,'').replace(',','.').replace('−','-'); if(s==='') return null; var x=parseFloat(s); return isNaN(x)?null:x; }
+function fmt(x,keep){ if(x===null||x===undefined||isNaN(x)) return ''; if(!keep && Math.abs(x)<0.05) return ''; var neg=x<0; x=Math.abs(x);
+  var s=x.toFixed(1).split('.'); var i=s[0].replace(/\B(?=(\d{3})+(?!\d))/g,' '); return (neg?'−':'')+i+','+s[1]; }
+function fmtIn(x,dec){ if(x===null||x===undefined||Math.abs(x)<1e-9) return ''; var k=Math.pow(10,dec===undefined?1:dec); var r=Math.round(x*k)/k; return String(r).replace('.',',').replace('-','\u2212'); }
+function pctf(x){ return (Math.round(x*100)/100).toString().replace('.',',')+' %'; }
+function clone(o){return JSON.parse(JSON.stringify(o));}
+function sum(a){var t=0;for(var i=0;i<a.length;i++)t+=a[i]||0;return t;}
+function artById(id){for(var i=0;i<DATA.arts.length;i++) if(DATA.arts[i].id===id) return DATA.arts[i]; return null;}
+function storeLabel(k){for(var i=0;i<DATA.stores.length;i++) if(DATA.stores[i].key===k) return DATA.stores[i].label; return k;}
+
+/* ---------- состояние: умолчания из 2026 ---------- */
+function defaults(){
+  var s={v:1,name:'План 2027',start:null,thr:95,rev:{},a:{},ov:{},sc:{pes:80,opt:110,sel:'base',zak:false,real:{}},ui:{show26:true,p100:true,p100z:true}};
+  DATA.stores.forEach(function(st){ s.sc.real[st.key]=st.real; });
+  DATA.stores.forEach(function(st){ var r=[]; for(var m=0;m<12;m++){ r.push(st.plan?st.plan[m]:(st['new']?0:(m<11?st.r26[m]:st.r26[10]))); } s.rev[st.key]=r; });
+  s.plan1=true; s.plan105=true;
+  DATA.arts.forEach(function(a){ s.a[a.id]=defArt(a); });
+  if(DATA.preset){ var keep=S; S=s; merge(clone(DATA.preset)); s=S; S=keep; }
+  return s;
+}
+function defArt(a){
+  var o={method:a.method};
+  if(a.method==='stores'){o.pct=clone(a.pct||{});o.fix=clone(a.fix||{});o.common=a.common||0;}
+  if(a.method==='fixed') o.amount=a.amount;
+  if(a.method==='manual') o.monthly=clone(a.monthly);
+  if(a.method==='ofzak') o.pct=a.pct;
+  if(a.method==='tax'){o.rate=a.rate;o.base=a.base;}
+  return o;
+}
+function load(){
+  S=defaults();
+  try{ var t=localStorage.getItem(KEY); if(t){ merge(JSON.parse(t)); } }catch(e){}
+}
+function merge(x){
+  if(!x||typeof x!=='object') return;
+  ['name','start','thr'].forEach(function(k){ if(k in x) S[k]=x[k]; });
+  if(x.ui) S.ui=x.ui;
+  if(x.sc){ var rl=S.sc.real; S.sc=x.sc; if(S.sc.sel==='opt') S.sc.sel='base'; if(!S.sc.real) S.sc.real=rl; else DATA.stores.forEach(function(st){ if(S.sc.real[st.key]===undefined) S.sc.real[st.key]=rl[st.key]; }); }
+  if(x.rev) for(var k in x.rev) if(S.rev[k]) S.rev[k]=x.rev[k];
+  if(x.a) for(var id in x.a) if(S.a[id]) S.a[id]=x.a[id];
+  if(x.ov) S.ov=x.ov;
+  // план выручки владельца 16.12 ставится и в уже сохранённый план (остальной ввод не трогаем)
+  if(!x.plan1){ DATA.stores.forEach(function(st){ if(st.plan) S.rev[st.key]=st.plan.slice(); }); }
+  S.plan1=true;
+  // 16.12: план 7 магазинов = план 2026 + 5 % — ставится один раз и в сохранённый план
+  if(!x.plan105){ DATA.stores.forEach(function(st){ if(st.plan) S.rev[st.key]=st.plan.slice(); }); }
+  S.plan105=true;
+}
+var saveT;
+function save(){ clearTimeout(saveT); saveT=setTimeout(function(){ try{ localStorage.setItem(KEY,JSON.stringify(S)); $('savednote').textContent='Сохранено в этом браузере: '+new Date().toLocaleTimeString('ru-RU')+'. Файлом можно сохранить версию и открыть её потом или на другом компьютере.'; }catch(e){} },250); }
+
+/* ---------- расчёт ---------- */
+/* k — доля плана выручки (сценарий): выручка магазинов × k, всё, что считается от выручки, меняется вместе с ней;
+   постоянные суммы, ручные строки и свои цифры в ячейках — не меняются (закупка — только с галочкой) */
+function scK(id){ if(id==='real') return S.sc.real; return id==='pes'?(num(S.sc.pes)||0)/100:1; }
+function scName(id){ if(id==='real') return 'Реалистичный (выполнение плана 2026 по магазинам)'; return id==='pes'?'Пессимистичный ('+fmtIn(num(S.sc.pes))+' % плана)':(id==='opt'?'Оптимистичный ('+fmtIn(num(S.sc.opt))+' % плана)':'План (100 %)'); }
+function compute(k){
+  if(k===undefined) k=1;
+  var r={k:k,rev:[],revS:{},art:{},grp:{},op:[],inv:[],fin:[],net:[],dep:[],cum:[],b0:[],b1:[]};
+  var m,i;
+  // k — число (все магазины) или {магазин: % плана} (реалистичный)
+  DATA.stores.forEach(function(st){ var ks=(typeof k==='object')?(num(k[st.key])===null?1:num(k[st.key])/100):k; r.revS[st.key]=S.rev[st.key].map(function(x){return (x||0)*ks;}); });
+  for(m=0;m<12;m++){ var t=0; DATA.stores.forEach(function(st){ t+=r.revS[st.key][m]; }); r.rev.push(t); }
+  if(typeof k==='object'){ var b0=0,b1=0; DATA.stores.forEach(function(st){ b0+=sum(S.rev[st.key]); b1+=sum(r.revS[st.key]); }); r.k=b0?b1/b0:1; }
+  var later=[];
+  DATA.arts.forEach(function(a){ if(S.a[a.id].method==='ofzak') later.push(a); else r.art[a.id]=calcArt(a,r); });
+  later.forEach(function(a){ r.art[a.id]=calcArt(a,r); });
+  DATA.groups.forEach(function(g){ r.grp[g.id]=[0,0,0,0,0,0,0,0,0,0,0,0]; });
+  DATA.arts.forEach(function(a){ for(m=0;m<12;m++) r.grp[a.grp][m]+=r.art[a.id].v[m]; });
+  for(m=0;m<12;m++){
+    var op=0,inv=0,fin=0,dep=0;
+    DATA.groups.forEach(function(g){ var v=r.grp[g.id][m]; if(g.act==='op') op+=v; else if(g.act==='inv') inv+=v; else if(g.act==='dep') dep+=v; else fin+=v; });
+    r.op.push(op); r.inv.push(inv); r.fin.push(fin); r.net.push(op+inv+fin); r.dep.push(dep);
+    r.cum.push((m?r.cum[m-1]:0)-dep);
+    var b0 = m===0 ? (num(S.start)||0) : r.b1[m-1];
+    r.b0.push(b0); r.b1.push(b0+op+inv+fin+dep);
+  }
+  return r;
+}
+function calcArt(a,r){
+  var c=S.a[a.id], v=[], br=null, m, sg=a.sign, ov=S.ov[a.id]||{};
+  if(c.method==='rev'){ for(m=0;m<12;m++) v.push(r.rev[m]); br={}; DATA.stores.forEach(function(st){ br[st.key]=r.revS[st.key].slice(); }); }
+  else if(c.method==='stores'){
+    br={};
+    DATA.stores.forEach(function(st){ var p=num(c.pct&&c.pct[st.key])||0, f=num(c.fix&&c.fix[st.key])||0; if(!p&&!f) return;
+      var row=[]; for(m=0;m<12;m++) row.push(sg*((r.revS[st.key][m]||0)*p/100+f)); br[st.key]=row; });
+    var cm=num(c.common)||0; if(cm) { var row=[]; for(m=0;m<12;m++) row.push(sg*cm); br['_common']=row; }
+    for(m=0;m<12;m++){ var t=0; for(var k in br) t+=br[k][m]; v.push(t); }
+  }
+  else if(c.method==='fixed'){ for(m=0;m<12;m++) v.push(sg*Math.abs(num(c.amount)||0)); }
+  else if(c.method==='manual'){ var kz=1; /* закупка от сценария не зависит (закуп — на полгода вперёд) */ for(m=0;m<12;m++){ var x=num(c.monthly[m])||0; v.push(a.free?x:sg*Math.abs(x)*kz); } }
+  else if(c.method==='ofzak'){ var z=r.art[zakId()].v; for(m=0;m<12;m++) v.push(sg*Math.abs(z[m])*(num(c.pct)||0)/100); }
+  else if(c.method==='tax'){ var h1=0; for(m=0;m<6;m++) h1+=r.rev[m]; for(m=0;m<12;m++){ var x=0; if(m===1) x=(num(c.base)||0)*(num(c.rate)||0)/100; if(m===7) x=h1*(num(c.rate)||0)/100; v.push(sg*x); } }
+  var o=[]; for(m=0;m<12;m++){ if(ov[m]!==undefined&&ov[m]!==null){ var y=num(ov[m]); v[m]=a.free?y:sg*Math.abs(y); o.push(true);} else o.push(false); }
+  return {v:v,br:br,ov:o};
+}
+var ZAK=null; function zakId(){ if(ZAK) return ZAK; DATA.arts.forEach(function(a){ if(a.name==='Закупка товара') ZAK=a.id; }); return ZAK; }
+
+/* ---------- как считается (подпись) ---------- */
+function howText(a){
+  var c=S.a[a.id];
+  if(c.method==='rev') return 'сумма плана выручки';
+  if(c.method==='fixed') return fmt(Math.abs(num(c.amount)||0),true)+' в месяц';
+  if(c.method==='manual') return 'вручную по месяцам';
+  if(c.method==='ofzak') return pctf(num(c.pct)||0)+' от закупки';
+  if(c.method==='tax') return pctf(num(c.rate)||0)+' выручки полугодия (фев, авг)';
+  if(c.method==='stores'){ var n=0,hasP=false,hasF=false; for(var k in c.pct) if(num(c.pct[k])){n++;hasP=true;} for(var k2 in c.fix) if(num(c.fix[k2])){hasF=true;}
+    return hasP&&!hasF ? '% от выручки магазинов' : (hasF&&!hasP ? 'сумма по магазинам' : 'по магазинам'); }
+  return '';
+}
+function needs(a){ var c=S.a[a.id]; if(!a.need||c.method!=='stores') return false; for(var i=0;i<a.need.length;i++){ if(!num(c.fix[a.need[i]])&&!num(c.pct[a.need[i]])) return true; } return false; }
+
+/* ---------- таблица выручки ---------- */
+function buildRev(){
+  var h='<thead><tr><th class="nm">Магазин</th><th>Итого 2027</th>';
+  for(var m=0;m<12;m++) h+='<th>'+MN[m]+'</th>';
+  h+='</tr></thead><tbody>';
+  DATA.stores.forEach(function(st){
+    h+='<tr><td class="nm">'+st.label+'</td><td class="tot" id="rt_'+st.key+'"></td>';
+    for(var m=0;m<12;m++){ var hint = st['new']?'':(m<11?fmt(st.r26[m]):(Math.abs(st.r26[10])>0.05?'ноя '+fmt(st.r26[10]):''));
+      h+='<td class="m inp'+(st['new']&&m===0?' need':'')+'"><input class="c" data-rs="'+st.key+'" data-m="'+m+'" value="'+fmtIn(S.rev[st.key][m])+'"><span class="h26">'+hint+'</span></td>'; }
+    h+='</tr>';
+  });
+  h+='<tr class="sum"><td class="nm">Вся сеть</td><td class="tot" id="rt_all"></td>';
+  for(var m2=0;m2<12;m2++) h+='<td id="rm_'+m2+'"></td>';
+  h+='</tr></tbody>';
+  $('revt').innerHTML=h;
+}
+
+/* ---------- таблица бюджета ---------- */
+function rowHead(cls,name,id,how,howCls){
+  var h='<tr class="'+cls+'" '+(id?'data-row="'+id+'"':'')+'><td class="nm">'+name+'</td><td class="how '+(howCls||'na')+'" '+(id&&howCls?'data-how="'+id+'"':'')+'>'+(how||'')+'</td>';
+  return h;
+}
+function buildBudget(){
+  var h='<thead><tr><th class="nm">Статья</th><th class="how">Как считается</th><th class="y26">2026<br>янв–ноя</th><th>ИТОГО<br>2027</th><th>% выр.</th>';
+  for(var m=0;m<12;m++) h+='<th>'+MN[m]+'<br>2027</th>';
+  h+='</tr></thead><tbody>';
+  h+='<tr class="sum"><td class="nm">Остаток на начало месяца</td><td class="how na"></td><td class="y26"></td><td class="tot"></td><td class="pc"></td>';
+  for(var m=0;m<12;m++) h+='<td class="m" id="b0_'+m+'"></td>';
+  h+='</tr>';
+  var acts=[['op','Операционный поток'],['inv','Инвестиционный поток'],['fin','Финансовый поток']];
+  function renderGroups(act){
+    DATA.groups.forEach(function(g){ if(g.act!==act) return;
+      var closed=CLOSED[g.id];
+      h+='<tr class="grp'+(closed?' closed':'')+'" data-grp="'+g.id+'"><td class="nm">'+g.name+'</td><td class="how na"></td><td class="y26" id="g26_'+g.id+'"></td><td class="tot" id="gt_'+g.id+'"></td><td class="pc" id="gp_'+g.id+'"></td>';
+      for(var m=0;m<12;m++) h+='<td class="m" id="gm_'+g.id+'_'+m+'"></td>';
+      h+='</tr>';
+      if(closed) return;
+      DATA.arts.forEach(function(a){ if(a.grp!==g.id) return;
+        var c=S.a[a.id], canExp=(c.method==='stores'||c.method==='rev');
+        var nm=(canExp?'<span class="exp" data-exp="'+a.id+'">'+(OPEN[a.id]?'▾':'▸')+'</span> ':'')+a.name;
+        var edit=c.method!=='rev';
+        h+='<tr class="art" data-row="'+a.id+'"><td class="nm">'+nm+'</td><td class="how'+(edit?'':' na')+(needs(a)?' need':'')+'" '+(edit?'data-how="'+a.id+'"':'')+' id="hw_'+a.id+'">'+howText(a)+'</td>';
+        h+='<td class="y26">'+fmt(sum(a.y26))+'</td><td class="tot" id="at_'+a.id+'"></td><td class="pc" id="ap_'+a.id+'"></td>';
+        for(var m=0;m<12;m++){
+          if(c.method==='manual') h+='<td class="m inp"><input class="c" data-ma="'+a.id+'" data-m="'+m+'" value="'+fmtIn(a.free?num(c.monthly[m]):a.sign*Math.abs(num(c.monthly[m])||0))+'"></td>';
+          else if(c.method==='rev') h+='<td class="m" id="am_'+a.id+'_'+m+'"></td>';
+          else h+='<td class="m ed" data-oa="'+a.id+'" data-m="'+m+'" id="am_'+a.id+'_'+m+'"></td>';
+        }
+        h+='</tr>';
+        if(canExp && OPEN[a.id]){
+          var keys=DATA.stores.map(function(s){return s.key;}).concat(['_common']);
+          keys.forEach(function(k){ h+='<tr class="sub" data-sub="'+a.id+'" data-k="'+k+'"><td class="nm">'+(k==='_common'?'общая часть (офис, компания)':storeLabel(k))+'</td><td class="how na"></td><td class="y26"></td><td class="tot" id="st_'+a.id+'_'+k+'"></td><td class="pc"></td>';
+            for(var m=0;m<12;m++) h+='<td class="m" id="sm_'+a.id+'_'+k+'_'+m+'"></td>';
+            h+='</tr>'; });
+        }
+      });
+    });
+  }
+  acts.forEach(function(ac){ renderGroups(ac[0]); });
+  renderGroups('dep');
+  h+='<tr class="sum"><td class="nm">Остаток на конец месяца (свободные деньги)</td><td class="how na"></td><td class="y26"></td><td class="tot" id="b1t"></td><td class="pc"></td>';
+  for(var m=0;m<12;m++) h+='<td class="m" id="b1_'+m+'"></td>';
+  h+='</tr><tr class="bal"><td class="nm">Накоплено на депозите (с 01.01.2027)</td><td class="how na"></td><td class="y26"></td><td class="tot" id="cumt"></td><td class="pc"></td>';
+  for(var m=0;m<12;m++) h+='<td class="m" id="cum_'+m+'"></td>';
+  h+='</tr>';
+  h+='</tbody>';
+  $('bt').innerHTML=h;
+}
+function setCell(id,val,pctOf,extraCls){
+  var e=$(id); if(!e) return;
+  var t=fmt(val); if(pctOf) t+='<span class="pr">'+(Math.abs(pctOf)>0.05&&Math.abs(val)>0.05?'('+(Math.round(1000*val/pctOf)/10).toString().replace('.',',')+' %)':'')+'</span>';
+  e.innerHTML=t;
+  e.className=e.className.replace(/\s(neg|ov|low)\b/g,'')+(extraCls||'');
+}
+var RS={};
+function update(){
+  RS={pes:compute(scK('pes')),real:compute(scK('real')),base:compute(1)};
+  R=RS[S.sc.sel]||RS.base;
+  var m, tr=sum(R.rev), rev26=0;
+  DATA.stores.forEach(function(st){ var e=$('rt_'+st.key); if(e) e.textContent=fmt(sum(S.rev[st.key])); rev26+=sum(st.r26); });
+  // таблица выручки — всегда план (ввод), не выбранный сценарий
+  $('rt_all').textContent=fmt(sum(RS.base.rev));
+  for(m=0;m<12;m++) $('rm_'+m).textContent=fmt(RS.base.rev[m]);
+  DATA.arts.forEach(function(a){
+    var x=R.art[a.id], t=sum(x.v);
+    var e=$('at_'+a.id); if(!e) return;
+    e.textContent=fmt(t); $('ap_'+a.id).textContent= tr&&Math.abs(t)>0.05 ? (Math.round(1000*t/tr)/10).toString().replace('.',',') : '';
+    var hw=$('hw_'+a.id); if(hw){ hw.textContent=howText(a); hw.className=hw.className.replace(/\sneed\b/g,'')+(needs(a)?' need':''); }
+    for(m=0;m<12;m++){ var c=$('am_'+a.id+'_'+m); if(c && !c.querySelector('input')){ c.textContent=fmt(x.v[m]); c.className=c.className.replace(/\sov\b/g,'')+(x.ov[m]?' ov':''); } }
+    if(OPEN[a.id] && x.br){
+      var keys=DATA.stores.map(function(s){return s.key;}).concat(['_common']);
+      keys.forEach(function(k){ var row=x.br[k]; var tt=$('st_'+a.id+'_'+k); if(!tt) return;
+        var trn=tt.parentNode; trn.style.display=row&&Math.abs(sum(row))>0.0005?'':'none';
+        tt.textContent=row?fmt(sum(row)):''; for(m=0;m<12;m++) $('sm_'+a.id+'_'+k+'_'+m).textContent=row?fmt(row[m]):''; });
+    }
+  });
+  DATA.groups.forEach(function(g){
+    var y26=0; DATA.arts.forEach(function(a){ if(a.grp===g.id) y26+=sum(a.y26); });
+    $('g26_'+g.id).textContent=fmt(y26); var t=sum(R.grp[g.id]); $('gt_'+g.id).textContent=fmt(t);
+    $('gp_'+g.id).textContent= tr&&Math.abs(t)>0.05 ? (Math.round(1000*t/tr)/10).toString().replace('.',',') : '';
+    for(m=0;m<12;m++) $('gm_'+g.id+'_'+m).textContent=fmt(R.grp[g.id][m]);
+  });
+  var f26={op:0,inv:0,fin:0,dep:0};
+  DATA.arts.forEach(function(a){ DATA.groups.forEach(function(g){ if(g.id===a.grp) f26[g.act]+=sum(a.y26); }); });
+  var thr=null;  // порог убран (владелец 16.12)
+  for(m=0;m<12;m++){
+    var b0=R.b0[m], e0=$('b0_'+m); e0.textContent=fmt(b0,true); e0.className=e0.className.replace(/\s(neg|low)\b/g,'')+(b0<0?' neg':'');
+    var b=R.b1[m]; var cls=(b<0?' neg':'')+(thr!==null&&b<thr?' low':''); var e=$('b1_'+m); e.textContent=fmt(b,true); e.className=e.className.replace(/\s(neg|low)\b/g,'')+cls;
+  }
+  var bt=$('b1t'); bt.textContent=fmt(R.b1[11],true);
+  for(m=0;m<12;m++) $('cum_'+m).textContent=fmt(R.cum[m]); $('cumt').textContent=fmt(R.cum[11]);
+  $('scnote').textContent='Таблица показана по сценарию: '+scName(S.sc.sel)+(S.sc.sel!=='base'?' — выручка и всё, что от неё зависит, пересчитаны':'');
+  [].forEach.call(document.querySelectorAll('.scb'),function(b){ b.className='scb'+(b.getAttribute('data-sc')===S.sc.sel?' on':''); });
+  $('lg_pes').textContent=scName('pes').toLowerCase();
+  kpis(); chart();
+  $('pname').textContent='· '+(S.name||'');
+}
+function kpis(){
+  // плитки: только выручка и остаток на 31.12.2027 по трём сценариям + депозит (владелец 16.12)
+  var ids=['base','real','pes'], nm={pes:'Пессимистичный',real:'Реалистичный',base:'План'};
+  function lines(f){ return ids.map(function(id){ var v=f(RS[id]), cur=id===S.sc.sel;
+    return '<div style="display:flex;justify-content:space-between;gap:10px;'+(cur?'font-weight:700;':'color:var(--mute);')+'"><span>'+nm[id]+'</span><span'+(v<0?' style="color:var(--neg)"':'')+'>'+fmt(v,true)+'</span></div>'; }).join(''); }
+  var h='';
+  h+='<div class="kpi"><div class="l">Выручка 2027, млн ₸</div><div style="font-size:15px;line-height:1.7;margin-top:4px">'+lines(function(x){ return sum(x.rev); })+'</div></div>';
+  h+='<div class="kpi"><div class="l">Остаток на 31.12.2027 (свободные деньги), млн ₸</div><div style="font-size:15px;line-height:1.7;margin-top:4px">'+lines(function(x){ return x.b1[11]; })+'</div></div>';
+  h+='<div class="kpi"><div class="l">Накоплено на депозите на 31.12.2027</div><div class="v">'+fmt(R.cum[11],true)+' <span class="u">млн ₸</span></div><div class="s">в остаток не входит</div></div>';
+  $('kpis').innerHTML=h;
+}
+function chart(){
+  var W=1000,H=230,pl=60,pr=30,pt=12,pb=26, thr=null;
+  var vals=RS.pes.b1.concat(RS.real.b1,RS.base.b1); vals.push(0); if(thr!==null) vals.push(thr); vals.push(num(S.start)||0);
+  var lo=Math.min.apply(null,vals), hi=Math.max.apply(null,vals); if(hi-lo<1){hi+=1;lo-=1;} var pad=(hi-lo)*0.08; lo-=pad; hi+=pad;
+  function X(i){return pl+(W-pl-pr)*(i/11);} function Y(v){return pt+(H-pt-pb)*(1-(v-lo)/(hi-lo));}
+  var s='';
+  var step=Math.pow(10,Math.floor(Math.log(hi-lo)/Math.LN10)); if((hi-lo)/step<3) step/=2; if((hi-lo)/step>7) step*=2;
+  for(var g=Math.ceil(lo/step)*step; g<=hi; g+=step){ s+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(g)+'" y2="'+Y(g)+'" stroke="#eceff3"/><text x="'+(pl-6)+'" y="'+(Y(g)+4)+'" font-size="11" text-anchor="end" fill="#8a929c">'+fmt(g,true).replace(',0','')+'</text>'; }
+  s+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(0)+'" y2="'+Y(0)+'" stroke="#b23b3b" stroke-width="1.2"/>';
+  if(thr!==null) s+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(thr)+'" y2="'+Y(thr)+'" stroke="#e0a100" stroke-width="1.5" stroke-dasharray="6 4"/>';
+  var COL={pes:'#c0392b',real:'#7b4bb7',base:'#2f5fa7'}, i;
+  ['pes','real','base'].forEach(function(id){ var x=RS[id].b1, cur=id===S.sc.sel;
+    var p=''; for(i=0;i<12;i++) p+=(i?'L':'M')+X(i)+' '+Y(x[i]);
+    s+='<path d="'+p+'" fill="none" stroke="'+COL[id]+'" stroke-width="'+(cur?3:1.8)+'"'+(cur?'':' stroke-opacity=".75"')+'/>';
+    for(i=0;i<12;i++) s+='<circle cx="'+X(i)+'" cy="'+Y(x[i])+'" r="'+(cur?3.5:2.5)+'" fill="'+COL[id]+'"/>'; });
+  var xs=RS[S.sc.sel].b1, up=S.sc.sel!=='pes';
+  for(i=0;i<12;i++){ var b=xs[i]; s+='<text x="'+X(i)+'" y="'+(Y(b)+(up?-8:16))+'" font-size="11" font-weight="700" text-anchor="middle" fill="'+COL[S.sc.sel]+'">'+fmt(b,true)+'</text>';
+    s+='<text x="'+X(i)+'" y="'+(H-8)+'" font-size="11" text-anchor="middle" fill="#6b7480">'+MN[i]+'</text>'; }
+  $('chart').innerHTML=s;
+}
+
+/* ---------- окно «как считается» ---------- */
+var PA=null;
+function openPanel(id){
+  PA=id; var a=artById(id), c=S.a[id];
+  var opts=[['stores','% от выручки магазина и/или сумма по магазинам'],['fixed','Постоянная сумма в месяц'],['manual','Вручную по месяцам']];
+  if(a.method==='ofzak') opts.unshift(['ofzak','% от закупки того же месяца']);
+  if(a.method==='tax') opts.unshift(['tax','Налог за полугодие: февраль и август']);
+  var h='<h3>'+a.name+'</h3><div class="note">2026 январь–ноябрь: '+fmt(sum(a.y26),true)+' млн ₸, в среднем '+fmt(Math.abs(sum(a.y26))/11,true)+' в месяц, '+(function(){var r=0;DATA.stores.forEach(function(s){r+=sum(s.r26);});return pctf(100*Math.abs(sum(a.y26))/r);})()+' от выручки.</div>';
+  h+='<div class="row">Способ: <select id="pm">'+opts.map(function(o){return '<option value="'+o[0]+'"'+(o[0]===c.method?' selected':'')+'>'+o[1]+'</option>';}).join('')+'</select></div>';
+  h+='<div id="pbody">'+panelBody(a,c)+'</div>';
+  var nov=0, ov=S.ov[id]||{}; for(var k in ov) nov++;
+  h+='<div class="foot"><div class="btns"><button class="btn" id="p_def">Вернуть как 2026</button>'+(nov?'<button class="btn" id="p_clrov">Убрать свои цифры в ячейках ('+nov+')</button>':'')+'</div><button class="btn pri" id="p_ok">Готово</button></div>';
+  $('pan').innerHTML=h; $('ovl').className='on';
+  $('pm').onchange=function(){ switchMethod(a,this.value); $('pbody').innerHTML=panelBody(a,S.a[id]); bindPanel(a); afterChange(true); };
+  $('p_def').onclick=function(){ S.a[id]=defArt(a); delete S.ov[id]; afterChange(true); openPanel(id); };
+  if($('p_clrov')) $('p_clrov').onclick=function(){ delete S.ov[id]; afterChange(true); openPanel(id); };
+  $('p_ok').onclick=closePanel;
+  bindPanel(a);
+}
+function panelBody(a,c){
+  var h='';
+  if(c.method==='stores'){
+    h+='<div class="note">У каждого магазина: процент от его плановой выручки и/или постоянная сумма в месяц. «Общая часть» — то, что в 2026 платилось не магазином (офис, компания), сумма в месяц.</div>';
+    h+='<table><tr><th>Магазин</th><th>2026: % выручки</th><th>% выручки 2027</th><th>2026: в месяц</th><th>Сумма в месяц 2027</th></tr>';
+    DATA.stores.forEach(function(st){ if(!st.retail) return;
+      var nd=a.need&&a.need.indexOf(st.key)>=0&&!num(c.fix[st.key])&&!num(c.pct[st.key]);
+      h+='<tr><td>'+st.label+'</td><td>'+(a.pct26&&a.pct26[st.key]!==undefined?pctf(a.pct26[st.key]):'')+'</td><td><input type="text" data-pp="'+st.key+'" value="'+fmtIn(num(c.pct[st.key]),2)+'"></td>';
+      h+='<td>'+(a.avg26&&a.avg26[st.key]!==undefined?fmt(a.avg26[st.key],true):'')+'</td><td'+(nd?' class="need"':'')+'><input type="text" data-pf="'+st.key+'" value="'+fmtIn(num(c.fix[st.key]))+'"></td></tr>'; });
+    h+='<tr><td>Общая часть (офис, компания)</td><td></td><td></td><td>'+fmt(a.common||0,true)+'</td><td><input type="text" id="pc" value="'+fmtIn(num(c.common))+'"></td></tr></table>';
+    if(a.need) h+='<div class="note">Above Есентай: в 2026 его не было — впишите аренду в месяц (сумма или процент).</div>';
+  } else if(c.method==='fixed'){
+    h+='<div class="row">Сумма в месяц, млн ₸: <input type="text" id="pa" value="'+fmtIn(num(c.amount))+'"></div><div class="note">Одна и та же сумма каждый месяц. Отдельный месяц можно поправить прямо в таблице.</div>';
+  } else if(c.method==='manual'){
+    h+='<div class="row">Заполнить все 12 месяцев одной суммой: <input type="text" id="pfill"> <button class="btn" id="pfillb">Заполнить</button></div><div class="note">Потом каждую ячейку можно поправить в таблице.</div>';
+  } else if(c.method==='ofzak'){
+    h+='<div class="row">Процент от закупки того же месяца: <input type="text" id="po" value="'+fmtIn(num(c.pct),2)+'"> %</div><div class="note">В 2026 логистика составила '+pctf(a.pct||0)+' от оплат за товар.</div>';
+  } else if(c.method==='tax'){
+    h+='<div class="row">Ставка, % от выручки полугодия: <input type="text" id="pr" value="'+fmtIn(num(c.rate),2)+'"></div>';
+    h+='<div class="row">Выручка июль–декабрь 2026 (для февраля), млн ₸: <input type="text" id="pb" value="'+fmtIn(num(c.base))+'"></div>';
+    h+='<div class="note">Февраль 2027 = ставка × выручка второго полугодия 2026 (декабрь пока взят как ноябрь). Август 2027 = ставка × плановая выручка января–июня 2027. Ставка по 2026: августовский платёж ÷ выручка января–июня 2026.</div>';
+  }
+  return h;
+}
+function bindPanel(a){
+  var c=S.a[a.id];
+  var ins=$('pan').querySelectorAll('input[data-pp],input[data-pf]');
+  for(var i=0;i<ins.length;i++) ins[i].oninput=function(){ var k=this.getAttribute('data-pp'); if(k){ setOrDel(c.pct,k,this.value); } else { setOrDel(c.fix,this.getAttribute('data-pf'),this.value); } afterChange(false); };
+  if($('pc')) $('pc').oninput=function(){ c.common=num(this.value)||0; afterChange(false); };
+  if($('pa')) $('pa').oninput=function(){ c.amount=num(this.value)||0; afterChange(false); };
+  if($('po')) $('po').oninput=function(){ c.pct=num(this.value)||0; afterChange(false); };
+  if($('pr')) $('pr').oninput=function(){ c.rate=num(this.value)||0; afterChange(false); };
+  if($('pb')) $('pb').oninput=function(){ c.base=num(this.value)||0; afterChange(false); };
+  if($('pfillb')) $('pfillb').onclick=function(){ var x=num($('pfill').value)||0; for(var m=0;m<12;m++) c.monthly[m]=x; afterChange(true); };
+}
+function setOrDel(o,k,v){ var x=num(v); if(x===null||x===0) delete o[k]; else o[k]=x; }
+function switchMethod(a,meth){
+  var cur=R.art[a.id].v, c={method:meth};
+  if(meth==='stores'){ var d=defArt(a); if(d.method==='stores'){c=d;} else {c.pct={};c.fix={};c.common=0;} }
+  if(meth==='fixed'){ c.amount=Math.round(Math.abs(sum(cur))/12*1000)/1000; }
+  if(meth==='manual'){ c.monthly=cur.map(function(x){return Math.round(Math.abs(x)*1000)/1000;}); }
+  if(meth==='ofzak'||meth==='tax'){ c=defArt(a); }
+  S.a[a.id]=c; delete S.ov[a.id];
+}
+function closePanel(){ $('ovl').className=''; PA=null; buildBudget(); update(); }
+function afterChange(rebuild){ save(); if(rebuild){ buildBudget(); } update(); }
+
+/* ---------- события ---------- */
+document.addEventListener('input',function(e){
+  var t=e.target;
+  if(t.getAttribute('data-rs')){ S.rev[t.getAttribute('data-rs')][+t.getAttribute('data-m')]=num(t.value)||0; save(); update(); }
+  else if(t.getAttribute('data-ma')){ S.a[t.getAttribute('data-ma')].monthly[+t.getAttribute('data-m')]=num(t.value)||0; save(); update(); }
+});
+document.addEventListener('click',function(e){
+  var t=e.target;
+  if(t.getAttribute('data-ga')){ var k=t.getAttribute('data-ga'), g=num(document.querySelector('input[data-g="'+k+'"]').value)||0, st=null;
+    DATA.stores.forEach(function(s){ if(s.key===k) st=s; });
+    for(var m=0;m<12;m++){ var b=m<11?st.r26[m]:st.r26[10]; S.rev[k][m]=Math.round(b*(1+g/100)*1000)/1000; }
+    save(); buildRev(); update(); return; }
+  if(t.getAttribute('data-exp')){ var id=t.getAttribute('data-exp'); OPEN[id]=!OPEN[id]; buildBudget(); update(); return; }
+  var how=t.closest?t.closest('[data-how]'):null; if(how){ openPanel(how.getAttribute('data-how')); return; }
+  var gr=t.closest?t.closest('tr.grp'):null; if(gr){ var g2=gr.getAttribute('data-grp'); CLOSED[g2]=!CLOSED[g2]; buildBudget(); update(); return; }
+  var oc=t.closest?t.closest('td[data-oa]'):null;
+  if(oc && !oc.querySelector('input')){
+    var id2=oc.getAttribute('data-oa'), m2=+oc.getAttribute('data-m'), ov=S.ov[id2]||{};
+    var a=artById(id2), cur=R.art[id2].v[m2];
+    var inp=document.createElement('input'); inp.className='c'; inp.value=ov[m2]!==undefined?fmtIn(a.free?num(ov[m2]):a.sign*Math.abs(num(ov[m2]))):fmtIn(cur);
+    oc.innerHTML=''; oc.appendChild(inp); inp.focus(); inp.select();
+    var done=function(){ var x=num(inp.value); var calc=Math.abs(cur); if(x!==null && Math.abs(Math.abs(x)-calc)<0.05 && ov[m2]===undefined) x=null;
+      if(x===null){ if(S.ov[id2]){ delete S.ov[id2][m2]; } }
+      else if(ov[m2]!==undefined || Math.abs(Math.abs(x)-calc)>0.0005){ if(!S.ov[id2]) S.ov[id2]={}; S.ov[id2][m2]=x; }
+      if(S.ov[id2]){ var n=0; for(var q in S.ov[id2]) n++; if(!n) delete S.ov[id2]; }
+      oc.innerHTML=''; save(); update(); };
+    inp.onblur=done; inp.onkeydown=function(ev){ if(ev.key==='Enter'){ inp.blur(); } if(ev.key==='Escape'){ inp.value=ov[m2]!==undefined?fmtIn(num(ov[m2])):''; inp.blur(); } };
+    return;
+  }
+  if(t.id==='ovl'){ closePanel(); }
+});
+function howUI(){ var on=!!(S.ui&&S.ui.how); $('bt').className='t'+(on?'':' nohow'); $('bhow').textContent=on?'Скрыть «Как считается»':'Показать «Как считается»'; }
+function bindTop(){
+  $('bhow').onclick=function(){ S.ui.how=!S.ui.how; save(); howUI(); };
+  $('b26').onclick=function(){ S.ui.show26=!S.ui.show26; save(); draw26(); };
+  $('c_p100').onchange=function(){ S.ui.p100=this.checked; save(); draw26(); };
+  $('sc_pes').value=fmtIn(num(S.sc.pes));
+  $('sc_pes').oninput=function(){ S.sc.pes=num(this.value)||0; save(); update(); };
+  $('realtgl').onclick=function(){ var bx=$('realbox'); bx.className=bx.className.indexOf('on')>=0?'realbox noprint':'realbox noprint on'; drawReal(); };
+  [].forEach.call(document.querySelectorAll('.scb'),function(b){ b.onclick=function(){ S.sc.sel=b.getAttribute('data-sc'); save(); buildBudget(); update(); }; });
+  $('p_name').value=S.name||''; $('p_start').value=fmtIn(num(S.start));
+  $('p_name').oninput=function(){ S.name=this.value; save(); update(); };
+  $('p_start').oninput=function(){ S.start=num(this.value); save(); update(); };
+  $('b_save').onclick=function(){ var b=new Blob([JSON.stringify(S,null,1)],{type:'application/json'}); var u=URL.createObjectURL(b);
+    var l=document.createElement('a'); l.href=u; l.download=(S.name||'План 2027').replace(/[\\/:*?"<>|]/g,'_')+'.json'; document.body.appendChild(l); l.click(); setTimeout(function(){URL.revokeObjectURL(u); l.remove();},500); };
+  $('b_load').onclick=function(){ $('f_load').click(); };
+  $('f_load').onchange=function(){ var f=this.files[0]; if(!f) return; var rd=new FileReader(); rd.onload=function(){ try{ var x=JSON.parse(rd.result); S=defaults(); merge(x); save(); init2(); }catch(err){ $('savednote').textContent='Файл не прочитан: это не файл плана.'; } }; rd.readAsText(f); this.value=''; };
+  $('b_reset').onclick=function(){ var sure=$('b_reset').getAttribute('data-sure'); if(!sure){ $('b_reset').setAttribute('data-sure','1'); $('b_reset').textContent='Точно? Нажмите ещё раз'; setTimeout(function(){ $('b_reset').removeAttribute('data-sure'); $('b_reset').textContent='Начать заново (версия 17.12)'; },4000); return; }
+    S=defaults(); save(); $('b_reset').removeAttribute('data-sure'); $('b_reset').textContent='Начать заново (версия 17.12)'; init2(); };
+  $('b_print').onclick=function(){ window.print(); };
+}
+function drawReal(){
+  var h='<b>Реалистичный сценарий:</b> план выручки каждого магазина × свой процент. По умолчанию — сколько магазин сделал от того же плана в 2026 (ДДС январь–ноябрь, за вычетом возвратов); Above Есентай — как Above&amp;Beyond; где плана не было — 100 %.';
+  h+='<table><tr><th>Магазин</th><th>2026: выполнение</th><th>Реалистичный, %</th><th>Выручка 2027: план</th><th>реалистичный</th></tr>';
+  DATA.stores.forEach(function(st){ var p=sum(S.rev[st.key]), k=num(S.sc.real[st.key]); if(k===null) k=100;
+    h+='<tr><td>'+st.label+'</td><td>'+fmtIn(st.real)+' %</td><td><input data-real="'+st.key+'" value="'+fmtIn(num(S.sc.real[st.key]))+'"> %</td><td>'+fmt(p)+'</td><td id="rl_'+st.key+'">'+fmt(p*k/100)+'</td></tr>'; });
+  h+='</table><button class="btn" id="real_def">Вернуть проценты 2026</button>';
+  $('realbox').innerHTML=h;
+  [].forEach.call($('realbox').querySelectorAll('input[data-real]'),function(i){ i.oninput=function(){ var k=this.getAttribute('data-real'); var x=num(this.value); S.sc.real[k]=x===null?100:x; save(); update();
+    var p=sum(S.rev[k]); $('rl_'+k).textContent=fmt(p*S.sc.real[k]/100); }; });
+  $('real_def').onclick=function(){ DATA.stores.forEach(function(st){ S.sc.real[st.key]=st.real; }); save(); update(); drawReal(); };
+}
+function draw26(){
+  if(!S.ui) S.ui={show26:true,p100:true,p100z:true};
+  var U=S.ui;
+  $('s26body').style.display=U.show26?'':'none'; $('b26').textContent=U.show26?'Скрыть блок':'Показать блок';
+  $('s26').className=U.show26?'':'noprint';   // скрытый блок не печатается
+  $('c_p100').checked=!!U.p100;
+  var st=DATA.bal26, P=DATA.plan26, W=1000,H=250,pl=60,pr=30,pt=16,pb=26, i;
+  var L=[{v:st, col:'#4a5260', name:'факт 2026', solid:true}];
+  if(U.p100) L.push({v:[st[0]].concat(P.end), col:'#2f5fa7', name:'если бы план выполнялся на 100 %'});
+  L[0].v=st.slice(0,12);
+  var vals=[0]; L.forEach(function(l){ vals=vals.concat(l.v); });
+  var lo=Math.min.apply(null,vals), hi=Math.max.apply(null,vals); var pad=(hi-lo)*0.1; lo-=pad; hi+=pad;
+  function X(i){return pl+(W-pl-pr)*(i/11);} function Y(v){return pt+(H-pt-pb)*(1-(v-lo)/(hi-lo));}
+  var s='', step=Math.pow(10,Math.floor(Math.log(hi-lo)/Math.LN10)); if((hi-lo)/step<3) step/=2; if((hi-lo)/step>7) step*=2;
+  for(var g=Math.ceil(lo/step)*step; g<=hi; g+=step){ s+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(g)+'" y2="'+Y(g)+'" stroke="#eceff3"/><text x="'+(pl-6)+'" y="'+(Y(g)+4)+'" font-size="11" text-anchor="end" fill="#8a929c">'+fmt(g,true).replace(',0','')+'</text>'; }
+  s+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+Y(0)+'" y2="'+Y(0)+'" stroke="#b23b3b" stroke-width="1.2"/>';
+  // сверху вниз по значению: подпись верхней линии — над точкой, нижней — под точкой
+  L.slice().reverse().forEach(function(l){ var p=''; for(i=0;i<12;i++) p+=(i?'L':'M')+X(i)+' '+Y(l.v[i]);
+    s+='<path d="'+p+'" fill="none" stroke="'+l.col+'" stroke-width="'+(l.solid?2.6:2.2)+'"'+(l.solid?'':' stroke-dasharray="7 5"')+'/>';
+    for(i=(l.solid?0:1);i<12;i++){ var others=L.filter(function(o){return o!==l;}).map(function(o){return o.v[i];});
+      var below=others.some(function(o){ return o>l.v[i]; }) && !others.every(function(o){ return o>l.v[i]+0.0001; })?false:others.length&&others.every(function(o){ return o>l.v[i]; });
+      s+='<circle cx="'+X(i)+'" cy="'+Y(l.v[i])+'" r="3.2" fill="'+l.col+'"/><text x="'+X(i)+'" y="'+(Y(l.v[i])+(below?16:-8))+'" font-size="11" font-weight="700" text-anchor="middle" fill="'+l.col+'">'+fmt(l.v[i],true)+'</text>'; } });
+  for(i=0;i<12;i++) s+='<text x="'+X(i)+'" y="'+(H-8)+'" font-size="11" text-anchor="middle" fill="#6b7480">'+(i?'конец '+MN[i-1].toLowerCase():'на 01.01')+'</text>';
+  $('chart26').innerHTML=s;
+  $('lg26').innerHTML=L.map(function(l){ return '<span><span class="sw" style="background:'+l.col+'"></span>'+l.name+'</span>'; }).join('');
+  var n='';
+  if(U.p100) n='<b>Примерный расчёт «если бы все 7 магазинов выполнили план 2026 ровно на 100 %»</b>: выручка магазина = план месяца; вместе с ней растут возвраты, ЗП продавцов, переменная аренда, налоги ЗП и услуги банка — той же долей от продаж, что у магазина в 2026; налог ИП в августе — с прироста выручки января–июня. Закупка, логистика, аренда, офис и остальные статьи — как были (объём закупа определяется за полгода вперёд и от выручки не зависит). В октябре факт был выше плана, поэтому там линии идут вниз.';
+  $('n100').innerHTML=n; $('n100').style.display=n?'':'none';
+  function row(cls,name,arr,tot,sign){ var r='<tr class="'+cls+'"><td class="nm">'+name+'</td>'; for(var q=0;q<11;q++) r+='<td'+(arr[q]<0?' class="neg"':'')+'>'+(sign&&arr[q]>0?'+':'')+fmt(arr[q],true)+'</td>'; return r+'<td class="tot">'+(sign&&tot>0?'+':'')+fmt(tot,true)+'</td></tr>'; }
+  var h='<thead><tr><th class="nm">2026, млн ₸</th>'; for(i=0;i<11;i++) h+='<th>'+MN[i]+'</th>'; h+='<th>Янв–ноя</th></tr></thead><tbody>';
+  var d=[]; for(i=0;i<11;i++) d.push(st[i+1]-st[i]);
+  h+=row('bal','На начало месяца',st.slice(0,11),st[0]);
+  h+=row('art','Изменение за месяц',d,st[11]-st[0],true);
+  h+=row('sum','На конец месяца — факт',st.slice(1,12),st[11]);
+  if(U.p100){ h+='<tr class="grp"><td class="nm">Если бы план выполнялся на 100 %</td>'; for(i=0;i<12;i++) h+='<td></td>'; h+='</tr>';
+    h+=row('art','Выручка больше (+) / меньше (−), чем на самом деле',P.extra,sum(P.extra),true); }
+  if(U.p100){ h+=row('art','Денег за месяц больше (после зарплат, налогов, аренды, банка, возвратов)',P.delta,sum(P.delta),true);
+    h+=row('sum','На конец месяца — если бы план 100 %',P.end,P.end[10]); }
+  $('t26').innerHTML=h+'</tbody>';
+}
+function init2(){ bindTop(); draw26(); buildRev(); buildBudget(); howUI(); update(); }
+$('snyato').textContent=DATA.snyato;
+load(); init2();
+</script>
+</body>
+</html>
