@@ -70,6 +70,12 @@ tr.sel td{background:#e3ecfa!important}
 .bigimg img{max-width:92vw;max-height:88vh;border-radius:8px;background:#fff}
 .note{font-size:12.5px;color:var(--mut);padding:0 4px 10px}
 tr.sub-t td{background:#f8f9fc;color:#3d4657}
+.dd{display:inline-flex;flex-direction:column;gap:3px}
+.dd .lbl{margin:0 0 0 2px}
+.dd select{-webkit-appearance:none;appearance:none;font:inherit;font-size:15px;font-weight:600;color:var(--ink);background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%234a5468' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 12px center;border:1px solid #cfd6e2;border-radius:10px;padding:9px 36px 9px 12px;min-width:150px;cursor:pointer}
+.dd select:disabled{color:var(--mut);background-color:#f1f3f7;cursor:default}
+.dd select.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+.bar .rt{align-self:flex-end}
 .bar+.bar{margin-top:-4px}
 .art{cursor:pointer}
 .art:hover{border-color:#9fb3d1;box-shadow:0 2px 8px rgba(30,50,90,.12)}
@@ -152,18 +158,14 @@ tr.tot td.sub{color:#5b6475}
 <header><h1>27Z — бренды</h1><div class="meta" id="meta"></div></header>
 <div class="wrap">
   <div class="bar">
-    <span class="lbl">Бренд</span><div class="seg" id="sb"></div>
-  </div>
-  <div class="bar">
-    <span class="lbl">Пол</span><div class="seg" id="sg"></div>
-    <span class="lbl">Группа</span><div class="seg" id="sv"></div>
+    <label class="dd"><span class="lbl">Бренд</span><select id="sb"></select></label>
+    <label class="dd"><span class="lbl">Пол</span><select id="sg"></select></label>
+    <label class="dd"><span class="lbl">Группа</span><select id="sv"></select></label>
+    <label class="dd"><span class="lbl">Категория</span><select id="sc"></select></label>
     <span class="rt">
     <label class="chk" title="Печатать блок «Артикулы» с фото"><input type="checkbox" id="pa"> Артикулы в печать</label>
     <button class="prn" id="pb">Печать</button>
     <button class="prn" id="rb" title="Загрузить самую свежую версию страницы">Обновить</button></span>
-  </div>
-  <div class="bar" id="catbar">
-    <span class="lbl">Категория</span><div class="seg" id="sc"></div>
   </div>
   <div class="pfilt" id="pf"></div>
   <div class="card" id="groups"></div>
@@ -228,24 +230,41 @@ function seg(el, vals, cur, avail, set, label) {
   for (var j = 0; j < bs.length; j++) bs[j].onclick = function () { if (this.disabled) return; set(this.getAttribute('data-v')); render(); };
 }
 
+// Выпадающий список (решение владельца 17.12.2026: бренд, пол, группа, категория — списками).
+// vals — [значение, подпись]; avail(v) — можно ли выбрать (нельзя — пункт серый).
+function sel(el, vals, cur, avail, set) {
+  var h = '';
+  for (var i = 0; i < vals.length; i++) {
+    var v = vals[i][0], dis = avail && !avail(v);
+    h += '<option value="' + esc(v) + '"' + (v === cur ? ' selected' : '') + (dis ? ' disabled' : '') + '>' + esc(vals[i][1]) + '</option>';
+  }
+  el.innerHTML = h;
+  el.disabled = vals.length < 2;
+  // выбран не «все» — рамка подсвечена, чтобы суженный срез было видно издалека
+  el.className = (!el.disabled && cur !== 'Все' && el.id !== 'sb' && el.id !== 'sg') ? 'on' : '';
+  el.onchange = function () { set(this.value); render(); };
+}
+function pairs(list, allLabel) { var o = allLabel ? [['Все', allLabel]] : []; for (var i = 0; i < list.length; i++) o.push([list[i], list[i]]); return o; }
+
 function render() {
   document.body.className = (ST.parts ? '' : 'no-arts');
   $('pa').checked = ST.parts;
   $('meta').textContent = 'данные по ' + DATA.to + ' · вся сеть · штуки';
   var bs = [];
-  for (var i = 0; i < DATA.brands.length; i++) bs.push(DATA.brands[i].b);
-  seg($('sb'), bs, ST.br, null, function (v) { ST.br = v; ST.grp = 'Все'; ST.cat = 'Все'; }, brName);
+  for (var i = 0; i < DATA.brands.length; i++) bs.push([DATA.brands[i].b, DATA.brands[i].name]);
+  sel($('sb'), bs, ST.br, null, function (v) { ST.br = v; ST.grp = 'Все'; ST.cat = 'Все'; });
   // пол: у бренда может не быть женского (или мужского) — кнопка гаснет
   if (!arts(ST.br, ST.g, 'Все', 'Все').length) ST.g = arts(ST.br, 'Муж.', 'Все', 'Все').length ? 'Муж.' : 'Жен.';
-  seg($('sg'), ['Муж.', 'Жен.'], ST.g, function (v) { return arts(ST.br, v, 'Все', 'Все').length > 0; }, function (v) { ST.g = v; ST.grp = 'Все'; ST.cat = 'Все'; });
+  var gs = [];
+  if (arts(ST.br, 'Муж.', 'Все', 'Все').length) gs.push(['Муж.', 'Мужское']);
+  if (arts(ST.br, 'Жен.', 'Все', 'Все').length) gs.push(['Жен.', 'Женское']);
+  sel($('sg'), gs, ST.g, null, function (v) { ST.g = v; ST.grp = 'Все'; ST.cat = 'Все'; });
   var grps = uniq(arts(ST.br, ST.g, 'Все', 'Все'), 'grp');
   if (grps.indexOf(ST.grp) < 0) ST.grp = 'Все';
-  seg($('sv'), ['Все'].concat(grps), ST.grp, null, function (v) { ST.grp = v; ST.cat = 'Все'; });
+  sel($('sv'), pairs(grps, grps.length > 1 ? 'Все группы' : null), grps.length > 1 ? ST.grp : (grps[0] || 'Все'), null, function (v) { ST.grp = v; ST.cat = 'Все'; });
   var cats = uniq(arts(ST.br, ST.g, ST.grp, 'Все'), 'cat');
   if (cats.indexOf(ST.cat) < 0) ST.cat = 'Все';
-  // категории показываем, только когда их больше одной
-  $('catbar').style.display = cats.length > 1 ? '' : 'none';
-  seg($('sc'), ['Все'].concat(cats), ST.cat, null, function (v) { ST.cat = v; });
+  sel($('sc'), pairs(cats, cats.length > 1 ? 'Все категории' : null), cats.length > 1 ? ST.cat : (cats[0] || 'Все'), null, function (v) { ST.cat = v; });
   $('pf').innerHTML = fltHtml() + (ST.parts && ST.sort === 'cat' ? ' <span class="ps">· артикулы по категориям</span>' : '');
 
   var list = arts(ST.br, ST.g, ST.grp, ST.cat);
@@ -270,7 +289,7 @@ function groupsCard() {
       h += row('pick', grps[i], cats[j], j === 0 || ST.cat !== 'Все' ? '<b>' + esc(grps[i]) + '</b>' : '', esc(cats[j]), l);
     }
     // подытог группы, когда в ней больше одной категории
-    if (ST.cat === 'Все' && cats.length > 1) h += row('pick sub-t', grps[i], 'Все', '', '<i>всего ' + esc(grps[i]).toLowerCase() + '</i>', arts(ST.br, ST.g, grps[i], 'Все'));
+    if (ST.grp === 'Все' && ST.cat === 'Все' && cats.length > 1) h += row('pick sub-t', grps[i], 'Все', '', '<i>всего ' + esc(grps[i]).toLowerCase() + '</i>', arts(ST.br, ST.g, grps[i], 'Все'));
   }
   var ta = total(all);
   if (full || shown > 1) h += '<tr class="tot' + (full ? ' pick' : '') + '" data-v="Все" data-m="Все"><td class="l" colspan="2">' + (full ? 'Весь бренд' : 'Итого') + '</td><td>' + ta.n + '</td><td>' + fI(ta.was) + '</td><td>' + fI(ta.sold) + '</td><td>' + fP(ta.sold, ta.was) + '</td><td>' + fI(ta.rem) + '</td><td>' + fP(ta.rem, ta.was) + '</td></tr>';
